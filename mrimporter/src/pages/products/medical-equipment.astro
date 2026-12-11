@@ -1,0 +1,169 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Hospital and Medical Equipment | MrImporter',
+  description: 'MrImporter coordinates sourcing of hospital and medical equipment: hospital beds, patient-care and diagnostic equipment, laboratory devices, monitoring systems, and hospital furniture.',
+  path: '/products/medical-equipment/',
+  ogImage: 'https://images.pexels.com/photos/12104186/pexels-photo-12104186.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Products', item: 'https://mrimporter.ir/products/' },
+        { '@type': 'ListItem', position: 3, name: 'Hospital and Medical Equipment', item: 'https://mrimporter.ir/products/medical-equipment/' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Hospital and Medical Equipment Sourcing Coordination',
+      serviceType: 'Medical equipment procurement coordination, hospital equipment sourcing',
+      provider: { '@id': 'https://mrimporter.ir/#organization' },
+      areaServed: 'International',
+      description: 'Coordination and communication services for sourcing hospital beds, patient-care equipment, diagnostic and laboratory devices, and hospital furniture.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What types of hospital equipment do you coordinate?', acceptedAnswer: { '@type': 'Answer', text: 'MrImporter coordinates inquiries for hospital beds and furniture, patient-care equipment, diagnostic equipment, laboratory devices, and patient monitoring systems as a trade contact between buyers and suppliers.' } },
+        { '@type': 'Question', name: 'What should hospitals check before ordering medical equipment?', acceptedAnswer: { '@type': 'Answer', text: 'Hospitals should verify the intended clinical use, power and installation requirements, spare parts availability, operator training needs, warranty terms, and the manufacturer documentation and regulatory status of the equipment in their market.' } },
+        { '@type': 'Question', name: 'Does MrImporter certify medical devices?', acceptedAnswer: { '@type': 'Answer', text: 'No. MrImporter is a trade coordination company. We communicate with suppliers and help exchange documentation, but we do not test, certify, or make medical performance claims about any device.' } },
+        { '@type': 'Question', name: 'How is medical equipment usually shipped internationally?', acceptedAnswer: { '@type': 'Answer', text: 'Medical equipment is typically shipped by sea or land freight in protective crating, with import documentation, insurance, and customs clearance arranged according to the destination country rules.' } },
+      ],
+    },
+  ],
+}}>
+  <PageHero
+    title="Hospital & Medical Equipment"
+    description="Hospital beds, patient-care equipment, diagnostic and laboratory devices, and monitoring systems, coordinated with professional supplier communication."
+    breadcrumb={[{ label: 'Products', href: '/products/' }, { label: 'Hospital & Medical Equipment' }]}
+    image="https://images.pexels.com/photos/12104186/pexels-photo-12104186.jpeg?auto=compress&cs=tinysrgb&w=1200&h=480&fit=crop"
+    imageAlt="State-of-the-art operating room fully equipped with advanced medical devices and surgical lights"
+  />
+
+  <article class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl space-y-12">
+      <section>
+        <h2 class="text-2xl font-extrabold">Category Introduction</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Hospital and medical equipment covers the durable, often technically sophisticated
+          products that healthcare facilities depend on: beds and furniture that shape patient
+          wards, diagnostic and laboratory devices that support clinical decisions, and monitoring
+          systems that track patient condition around the clock. Purchasing this equipment is a
+          significant investment, and the buying process usually involves technical committees,
+          budget cycles, and careful vendor evaluation.
+        </p>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          As a medical equipment procurement contact, MrImporter helps buyers and suppliers find
+          each other and communicate precisely. We coordinate specification discussions,
+          quotation requests, and documentation exchange so both sides can move from inquiry to
+          order with confidence.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Equipment Types</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Hospital beds:</strong> manual, semi-electric, and fully electric beds with adjustable positioning for general wards and intensive care.</li>
+          <li><strong>Patient-care equipment:</strong> infusion devices, suction units, and bedside equipment used in daily patient care.</li>
+          <li><strong>Diagnostic equipment:</strong> examination and imaging devices used for clinical assessment, subject to destination-market regulation.</li>
+          <li><strong>Medical laboratory equipment:</strong> centrifuges, microscopes, analyzers, and general laboratory bench equipment.</li>
+          <li><strong>Patient monitoring equipment:</strong> vital-sign monitors and related peripherals for wards and recovery areas.</li>
+          <li><strong>General hospital furniture:</strong> examination tables, trolleys, cabinets, wheelchairs, and waiting-area furniture.</li>
+          <li><strong>Non-invasive medical devices:</strong> equipment used for examination and support that does not require invasive procedures.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Applications</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          This equipment serves hospitals, specialty clinics, diagnostic centers, medical
+          laboratories, rehabilitation facilities, and medical-device distributors. A general
+          hospital typically needs a mixed procurement program: ward beds and furniture on one
+          cycle, laboratory build-out on another, and monitoring equipment replacement on a
+          third. Distributors, in turn, consolidate regional demand and supply smaller clinics
+          and practices.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Important Selection Considerations</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Clinical fit:</strong> match equipment class and features to the intended department and procedures, avoiding over- or under-specification.</li>
+          <li><strong>Installation and infrastructure:</strong> power supply, room dimensions, and any required gas or network connections should be confirmed before ordering.</li>
+          <li><strong>Maintenance and spare parts:</strong> confirm service arrangements, spare-part availability, and expected maintenance intervals with the supplier.</li>
+          <li><strong>Training and usability:</strong> nursing and technical staff need clear operating instructions and, where relevant, structured training.</li>
+          <li><strong>Warranty and support terms:</strong> clarify warranty duration, response times, and what happens after warranty expiration.</li>
+          <li><strong>Documentation:</strong> request technical specifications, instructions for use, and manufacturer quality documentation before purchase.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Quality, Documentation, and Regulatory Requirements</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Medical devices are regulated products, and requirements vary by country. Buyers should
+          confirm which regulatory approval applies in the destination market, request the
+          manufacturer's quality management documentation, and keep records of serial numbers and
+          conformity documents with each shipment. Maintenance logs and calibration records should
+          be planned from the day of installation. MrImporter coordinates the exchange of these
+          documents between buyer and supplier and encourages independent verification of any
+          claim. We do not make medical performance claims or issue certifications.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-6">
+          <div>
+            <h3 class="font-bold text-ink">What types of hospital equipment do you coordinate?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              MrImporter coordinates inquiries for hospital beds and furniture, patient-care
+              equipment, diagnostic equipment, laboratory devices, and patient monitoring systems
+              as a trade contact between buyers and suppliers.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What should hospitals check before ordering medical equipment?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Verify the intended clinical use, power and installation requirements, spare-parts
+              availability, operator training needs, warranty terms, and the manufacturer
+              documentation and regulatory status of the equipment in your market.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Does MrImporter certify medical devices?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              No. MrImporter is a trade coordination company. We communicate with suppliers and
+              help exchange documentation, but we do not test, certify, or make medical
+              performance claims about any device.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">How is medical equipment usually shipped internationally?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Medical equipment is typically shipped by sea or land freight in protective crating,
+              with import documentation, insurance, and customs clearance arranged according to
+              the destination country's rules.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-navy-50 rounded-2xl p-8">
+        <h2 class="text-xl font-extrabold">Related Pages</h2>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="/products/healthcare-supplies/" class="text-brand-700 font-medium hover:underline">Healthcare Supplies</a></li>
+          <li><a href="/products/" class="text-brand-700 font-medium hover:underline">All Product Categories</a></li>
+          <li><a href="/blog/hospital-equipment-selection/" class="text-brand-700 font-medium hover:underline">Guide: Selecting Hospital Equipment</a></li>
+          <li><a href="/contact/" class="text-brand-700 font-medium hover:underline">Contact MrImporter</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <CTASection title="Request a Medical Equipment Quotation" subtitle="Tell us which equipment you need, for which department, and at what quantity. We will coordinate the inquiry with suitable suppliers." />
+</PageLayout>

@@ -1,0 +1,47 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+  breadcrumb?: { label: string; href?: string }[];
+  image?: string;
+  imageAlt?: string;
+}
+const { title, description, breadcrumb = [], image, imageAlt = '' } = Astro.props;
+---
+
+<section class="bg-navy-900 text-white">
+  <div class="container-site py-14 sm:py-20">
+    {breadcrumb.length > 0 && (
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex flex-wrap items-center gap-1.5 text-sm text-navy-200">
+          <li><a href="/" class="hover:text-white transition-colors">Home</a></li>
+          {breadcrumb.map((item) => (
+            <li class="flex items-center gap-1.5">
+              <span aria-hidden="true" class="text-navy-400">/</span>
+              {item.href ? (
+                <a href={item.href} class="hover:text-white transition-colors">{item.label}</a>
+              ) : (
+                <span aria-current="page" class="text-white">{item.label}</span>
+              )}
+            </li>
+          ))}
+        </ol>
+      </nav>
+    )}
+    <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white max-w-4xl">{title}</h1>
+    {description && <p class="mt-4 max-w-3xl text-base sm:text-lg text-navy-200 leading-relaxed">{description}</p>}
+  </div>
+  {image && (
+    <div class="container-site pb-0">
+      <img
+        src={image}
+        alt={imageAlt}
+        width="1200"
+        height="480"
+        loading="eager"
+        decoding="async"
+        class="w-full h-56 sm:h-72 lg:h-80 object-cover rounded-t-2xl"
+      />
+    </div>
+  )}
+</section>

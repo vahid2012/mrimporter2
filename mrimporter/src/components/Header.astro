@@ -1,0 +1,95 @@
+---
+import Logo from './Logo.astro';
+
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+
+const nav = [
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about/' },
+  { label: 'Products', href: '/products/' },
+  { label: 'Trade Blog', href: '/blog/' },
+  { label: 'Contact', href: '/contact/' },
+];
+
+const isActive = (href: string) =>
+  href === '/' ? currentPath === '/' : currentPath === href.replace(/\/$/, '');
+---
+
+<header id="site-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-navy-100 transition-shadow">
+  <div class="container-site flex h-16 items-center justify-between gap-4">
+    <a href="/" class="shrink-0" aria-label="MrImporter home">
+      <Logo variant="light" />
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-1" aria-label="Main navigation">
+      {nav.map((item) => (
+        <a
+          href={item.href}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+          class:list={[
+            'px-3 py-2 text-sm font-medium rounded-md transition-colors',
+            isActive(item.href)
+              ? 'text-brand-700 bg-brand-50'
+              : 'text-ink hover:text-brand-700 hover:bg-navy-50',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-3">
+      <a href="/request-a-quote/" class="btn-primary py-2 px-5">Request a Quote</a>
+    </div>
+
+    <button
+      id="menu-btn"
+      type="button"
+      class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md text-navy-800 hover:bg-navy-50"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label="Open menu"
+    >
+      <svg id="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+      <svg id="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="hidden" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-navy-100 bg-white">
+    <nav class="container-site py-4 flex flex-col gap-1" aria-label="Mobile navigation">
+      {nav.map((item) => (
+        <a
+          href={item.href}
+          aria-current={isActive(item.href) ? 'page' : undefined}
+          class:list={[
+            'px-3 py-2.5 rounded-md text-sm font-medium',
+            isActive(item.href) ? 'text-brand-700 bg-brand-50' : 'text-ink hover:bg-navy-50',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a href="/request-a-quote/" class="btn-primary mt-2 justify-center">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  if (btn && menu) {
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      iconOpen?.classList.toggle('hidden', open);
+      iconClose?.classList.toggle('hidden', !open);
+    });
+  }
+</script>

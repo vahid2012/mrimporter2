@@ -1,0 +1,189 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/PageHero.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Request a Quote | MrImporter',
+  description: 'Request a quotation from MrImporter for healthcare supplies, medical equipment, industrial machinery, plant equipment, or tractor trucks. Your request is prepared for WhatsApp in seconds.',
+  path: '/request-a-quote/',
+  jsonLd: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+      { '@type': 'ListItem', position: 2, name: 'Request a Quote', item: 'https://mrimporter.ir/request-a-quote/' },
+    ],
+  },
+}}>
+  <PageHero
+    title="Request a Quote"
+    description="Fill in the form below. We prepare a structured quotation request and open it in WhatsApp for you to send."
+    breadcrumb={[{ label: 'Request a Quote' }]}
+  />
+
+  <section class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl">
+      <div class="bg-white rounded-2xl border border-navy-100 shadow-sm p-6 sm:p-10">
+        <form id="quote-form" novalidate>
+          <div class="grid sm:grid-cols-2 gap-5">
+            <div>
+              <label for="fullName" class="label">Full Name <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="fullName" name="fullName" required autocomplete="name" class="input" placeholder="e.g. John Smith" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="fullName-error">Please enter your full name.</p>
+            </div>
+
+            <div>
+              <label for="company" class="label">Company Name <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="company" name="company" required autocomplete="organization" class="input" placeholder="e.g. ABC Trading Ltd." />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="company-error">Please enter your company name.</p>
+            </div>
+
+            <div>
+              <label for="email" class="label">Business Email <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" class="input" placeholder="you@company.com" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="email-error">Please enter a valid business email address.</p>
+            </div>
+
+            <div>
+              <label for="country" class="label">Country <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="country" name="country" required autocomplete="country-name" class="input" placeholder="e.g. Germany" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="country-error">Please enter your country.</p>
+            </div>
+
+            <div>
+              <label for="category" class="label">Product Category <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <select id="category" name="category" required class="input">
+                <option value="">Select a category…</option>
+                <option>Healthcare Supplies</option>
+                <option>Hospital &amp; Medical Equipment</option>
+                <option>Light Industrial Machinery</option>
+                <option>Industrial Plant &amp; Maintenance Equipment</option>
+                <option>Heavy-Duty Tractor Trucks</option>
+                <option>Other / General Inquiry</option>
+              </select>
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="category-error">Please select a product category.</p>
+            </div>
+
+            <div>
+              <label for="productName" class="label">Product Name <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="productName" name="productName" required class="input" placeholder="e.g. Nitrile examination gloves" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="productName-error">Please enter the product name or description.</p>
+            </div>
+
+            <div>
+              <label for="quantity" class="label">Estimated Quantity <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="quantity" name="quantity" required class="input" placeholder="e.g. 5,000 boxes" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="quantity-error">Please enter an estimated quantity.</p>
+            </div>
+
+            <div>
+              <label for="contactMethod" class="label">Preferred Contact Method <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <select id="contactMethod" name="contactMethod" required class="input">
+                <option value="">Select…</option>
+                <option>WhatsApp</option>
+                <option>Email</option>
+                <option>Phone call</option>
+              </select>
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="contactMethod-error">Please choose a preferred contact method.</p>
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <label for="message" class="label">Message</label>
+            <textarea id="message" name="message" rows="4" class="input" placeholder="Optional: add specifications, packaging preferences, delivery destination, or other details."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary w-full justify-center mt-8 text-base">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.3-1l.4-.6c0-.2 0-.3-.1-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3Z"/>
+            </svg>
+            Continue to WhatsApp
+          </button>
+          <p class="mt-4 text-xs text-ink-muted text-center leading-relaxed">
+            This form does not store your data. It prepares a message and opens WhatsApp — you must
+            press Send in WhatsApp to deliver your request to MrImporter.
+          </p>
+        </form>
+
+        <div id="form-success" class="hidden text-center py-8" role="status">
+          <div class="w-14 h-14 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center mx-auto" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+          </div>
+          <h2 class="mt-4 text-xl font-extrabold text-ink">Your quotation request is ready</h2>
+          <p class="mt-2 text-sm text-ink-light max-w-md mx-auto">
+            WhatsApp should have opened with your message prepared. Please press <strong>Send</strong>
+            in WhatsApp to deliver it to MrImporter. If WhatsApp did not open,
+            <a id="wa-fallback" href="https://wa.me/989143403431" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">open WhatsApp here</a>.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 grid sm:grid-cols-3 gap-4 text-center text-sm">
+        <div class="bg-navy-50 rounded-xl p-4">
+          <p class="font-bold text-ink">No storage</p>
+          <p class="text-ink-light mt-1">Your details go directly to WhatsApp, not to a database.</p>
+        </div>
+        <div class="bg-navy-50 rounded-xl p-4">
+          <p class="font-bold text-ink">Fast response</p>
+          <p class="text-ink-light mt-1">A structured message helps us respond with real options.</p>
+        </div>
+        <div class="bg-navy-50 rounded-xl p-4">
+          <p class="font-bold text-ink">Direct line</p>
+          <p class="text-ink-light mt-1">Prefer to type yourself? WhatsApp us at +98 914 340 3431.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('quote-form') as HTMLFormElement | null;
+
+    function showError(id: string, show: boolean) {
+      const el = document.getElementById(`${id}-error`);
+      if (el) el.classList.toggle('hidden', !show);
+    }
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fields = ['fullName', 'company', 'email', 'country', 'category', 'productName', 'quantity', 'contactMethod'];
+        let valid = true;
+
+        for (const field of fields) {
+          const input = document.getElementById(field) as HTMLInputElement | HTMLSelectElement | null;
+          if (!input) continue;
+          const ok = input.value.trim() !== '' && input.checkValidity();
+          showError(field, !ok);
+          if (!ok && valid) input.focus();
+          if (!ok) valid = false;
+        }
+
+        if (!valid) return;
+
+        const get = (id: string) => (document.getElementById(id) as HTMLInputElement)?.value?.trim() || '';
+        const message = [
+          'New Quotation Request - MrImporter',
+          '',
+          `Full Name: ${get('fullName')}`,
+          `Company: ${get('company')}`,
+          `Business Email: ${get('email')}`,
+          `Country: ${get('country')}`,
+          `Product Category: ${get('category')}`,
+          `Product Name: ${get('productName')}`,
+          `Estimated Quantity: ${get('quantity')}`,
+          `Preferred Contact Method: ${get('contactMethod')}`,
+          get('message') ? `Message: ${get('message')}` : '',
+        ].filter(Boolean).join('\n');
+
+        const url = `https://wa.me/989143403431?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank', 'noopener');
+
+        form.classList.add('hidden');
+        document.getElementById('form-success')?.classList.remove('hidden');
+        const fallback = document.getElementById('wa-fallback');
+        if (fallback) fallback.setAttribute('href', url);
+      });
+    }
+  </script>
+</PageLayout>

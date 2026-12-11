@@ -1,0 +1,171 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Heavy-Duty Tractor Trucks and Commercial Vehicles | MrImporter',
+  description: 'MrImporter coordinates sourcing of heavy-duty tractor trucks and commercial tractor units: 4x2 and 6x4 configurations, cabin options, and import documentation support for fleet buyers.',
+  path: '/products/tractor-trucks/',
+  ogImage: 'https://images.pexels.com/photos/6563903/pexels-photo-6563903.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Products', item: 'https://mrimporter.ir/products/' },
+        { '@type': 'ListItem', position: 3, name: 'Heavy-Duty Tractor Trucks', item: 'https://mrimporter.ir/products/tractor-trucks/' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Heavy-Duty Tractor Truck Sourcing Coordination',
+      serviceType: 'Commercial vehicle import coordination, tractor unit sourcing',
+      provider: { '@id': 'https://mrimporter.ir/#organization' },
+      areaServed: 'International',
+      description: 'Coordination and communication services for sourcing heavy-duty tractor trucks and commercial tractor units, including documentation and import compliance support.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What is a tractor head truck?', acceptedAnswer: { '@type': 'Answer', text: 'A tractor head truck (also called a tractor unit or semi-trailer truck) is a commercial vehicle built to tow a semi-trailer. The tractor provides the engine, cab, and drivetrain, while the trailer carries the load.' } },
+        { '@type': 'Question', name: 'What is the difference between 4x2 and 6x4 tractor trucks?', acceptedAnswer: { '@type': 'Answer', text: 'A 4x2 tractor has two axles with one driven axle, offering lower weight and running cost for general road freight. A 6x4 has three axles with two driven axles, providing higher traction and payload capability for heavy loads and demanding routes.' } },
+        { '@type': 'Question', name: 'Can MrImporter quote specific vehicle prices or stock availability?', acceptedAnswer: { '@type': 'Answer', text: 'Vehicle prices and stock change constantly. MrImporter coordinates the inquiry with suppliers and communicates their current offers; we do not publish or guarantee prices, mileage, or availability on this website.' } },
+        { '@type': 'Question', name: 'What documents are involved in importing a tractor truck?', acceptedAnswer: { '@type': 'Answer', text: 'Typical documents include the commercial invoice, vehicle title and registration papers, customs declaration, transport documents, and any homologation or conformity papers required by the destination country.' } },
+      ],
+    },
+  ],
+}}>
+  <PageHero
+    title="Heavy-Duty Tractor Trucks"
+    description="Tractor head vehicles and commercial tractor units for long-haul and regional freight, with sourcing coordination and import documentation support."
+    breadcrumb={[{ label: 'Products', href: '/products/' }, { label: 'Heavy-Duty Tractor Trucks' }]}
+    image="https://images.pexels.com/photos/6563903/pexels-photo-6563903.jpeg?auto=compress&cs=tinysrgb&w=1200&h=480&fit=crop"
+    imageAlt="Red semi-truck with trailer driving on a desert highway with mountain views"
+  />
+
+  <article class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl space-y-12">
+      <section>
+        <h2 class="text-2xl font-extrabold">Category Introduction</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Heavy-duty tractor trucks are the workhorses of overland freight. A tractor head pulls a
+          semi-trailer, and the pairing is chosen carefully: the tractor's axle configuration,
+          engine, and cab must match the loads, routes, and duty cycle of the fleet it joins.
+          For fleet operators and freight companies, buying the wrong specification is far more
+          expensive than any price difference between offers.
+        </p>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          MrImporter supports commercial vehicle import as a trade coordination contact. We help
+          buyers define the configuration they need, communicate with vehicle suppliers, and
+          coordinate the commercial documentation involved in cross-border vehicle purchases.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Vehicle Configurations</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Tractor unit specifications are usually discussed using a few standard terms:
+        </p>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>4x2 configuration:</strong> two axles, one driven. The most common setup for general road freight, offering lower tare weight, simpler maintenance, and good fuel economy on highways.</li>
+          <li><strong>6x4 configuration:</strong> three axles, two driven. Preferred for heavier loads, poor road conditions, and applications where traction matters more than tare weight.</li>
+          <li><strong>Cabin configurations:</strong> day cabs for regional work, sleeper cabs for long-haul routes, and high-roof cabs where driver comfort on multi-day trips matters.</li>
+          <li><strong>Fifth-wheel and coupling:</strong> the tractor's coupling height and capacity must match the semi-trailer fleet it will serve.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Engine, Transmission, Payload, and Towing Terminology</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          When comparing commercial tractor units, fleet buyers typically review engine power and
+          torque characteristics against route profile, gearbox type (manual or automated) against
+          driver preference and fuel efficiency, and gross combination weight rating against the
+          loads to be carried. Payload and towing terms are often confused: gross vehicle weight
+          refers to the tractor itself, while gross combination weight includes the trailer and
+          load. Confirm which figures a supplier is quoting, and always check the legal weight
+          limits that apply on your routes.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Maintenance and Ownership Considerations</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Service network:</strong> confirm the availability of service points and trained technicians in your operating region.</li>
+          <li><strong>Parts availability:</strong> check lead times for common wear parts such as filters, brake components, and clutches.</li>
+          <li><strong>Driver comfort:</strong> for long-haul operations, sleeper cab quality and ergonomics affect driver retention.</li>
+          <li><strong>Fuel and duty cycle:</strong> match engine and axle ratios to typical routes; a wrong match shows up in fuel bills for years.</li>
+          <li><strong>Service records:</strong> maintain complete maintenance histories for every vehicle, both for resale value and warranty purposes.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Vehicle Documentation and Import Compliance</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Cross-border vehicle purchases involve more paperwork than most product imports.
+          Buyers should plan for the vehicle's title and registration papers, commercial invoice,
+          transport documents, customs declaration, and any homologation or conformity
+          certification the destination country requires for the vehicle's age, emissions class,
+          and steering configuration. Import rules for used versus new commercial vehicles differ
+          significantly between countries, so confirm the rules that apply to you before
+          committing. MrImporter coordinates the commercial documentation between buyer and
+          supplier and recommends verifying regulatory requirements with your local authorities.
+          We do not publish vehicle prices, mileage, or stock availability, and we are not an
+          authorized representative of any vehicle manufacturer.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-6">
+          <div>
+            <h3 class="font-bold text-ink">What is a tractor head truck?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              A tractor head truck (also called a tractor unit or semi-trailer truck) is a
+              commercial vehicle built to tow a semi-trailer. The tractor provides the engine, cab,
+              and drivetrain, while the trailer carries the load.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What is the difference between 4x2 and 6x4 tractor trucks?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              A 4x2 tractor has two axles with one driven axle, offering lower weight and running
+              cost for general road freight. A 6x4 has three axles with two driven axles,
+              providing higher traction and payload capability for heavy loads and demanding
+              routes.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Can MrImporter quote specific vehicle prices or stock availability?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Vehicle prices and stock change constantly. MrImporter coordinates the inquiry with
+              suppliers and communicates their current offers; we do not publish or guarantee
+              prices, mileage, or availability on this website.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What documents are involved in importing a tractor truck?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Typical documents include the commercial invoice, vehicle title and registration
+              papers, customs declaration, transport documents, and any homologation or
+              conformity papers required by the destination country.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-navy-50 rounded-2xl p-8">
+        <h2 class="text-xl font-extrabold">Related Pages</h2>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="/products/" class="text-brand-700 font-medium hover:underline">All Product Categories</a></li>
+          <li><a href="/products/industrial-plant-equipment/" class="text-brand-700 font-medium hover:underline">Industrial Plant &amp; Maintenance Equipment</a></li>
+          <li><a href="/blog/tractor-truck-configurations/" class="text-brand-700 font-medium hover:underline">Guide: Tractor Truck Configurations</a></li>
+          <li><a href="/blog/import-export-processes/" class="text-brand-700 font-medium hover:underline">Guide: Import and Export Processes</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <CTASection title="Request a Tractor Truck Quotation" subtitle="Tell us the configuration and duty profile your fleet needs. We will coordinate the inquiry with vehicle suppliers and communicate their offers." />
+</PageLayout>

@@ -1,0 +1,38 @@
+---
+interface ProductCardProps {
+  category: import('../data/products').ProductCategory;
+  loading?: 'eager' | 'lazy';
+}
+
+const { category, loading = 'lazy' } = Astro.props;
+---
+
+<article class="group bg-white rounded-2xl border border-navy-100 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+  <a href={category.slug} class="block overflow-hidden aspect-[4/3]">
+    <img
+      src={category.image}
+      alt={category.imageAlt}
+      width="940"
+      height="650"
+      loading={loading}
+      decoding="async"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+    />
+  </a>
+  <div class="p-6 flex flex-col flex-1">
+    <h3 class="text-lg font-bold text-ink">
+      <a href={category.slug} class="hover:text-brand-700 transition-colors">{category.title}</a>
+    </h3>
+    <p class="mt-2 text-sm text-ink-light leading-relaxed flex-1">{category.description}</p>
+    <a
+      href={category.slug}
+      class="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800"
+      aria-label={`View ${category.title} details`}
+    >
+      View details
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">
+        <path d="M5 12h14M12 5l7 7-7 7"></path>
+      </svg>
+    </a>
+  </div>
+</article>

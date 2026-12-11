@@ -1,0 +1,150 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'About Us | MrImporter',
+  description: 'Learn about MrImporter, an Iran-based international import and export company managed by Vahid Gholipoue, supporting product sourcing, procurement coordination, and trade communication.',
+  path: '/about/',
+  jsonLd: {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+      { '@type': 'ListItem', position: 2, name: 'About Us', item: 'https://mrimporter.ir/about/' },
+    ],
+  },
+}}>
+  <PageHero
+    title="About MrImporter"
+    description="An Iran-based international trade company focused on clear communication and professional coordination for importers, exporters, and procurement teams."
+    breadcrumb={[{ label: 'About Us' }]}
+  />
+
+  <section class="py-16 sm:py-20">
+    <div class="container-site grid lg:grid-cols-3 gap-12">
+      <div class="lg:col-span-2 space-y-10">
+        <div>
+          <h2 class="text-2xl font-extrabold">Company Introduction</h2>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            MrImporter is an international import and export company based in Urmia, West Azerbaijan
+            Province, Iran. We support international business customers with product sourcing
+            assistance, procurement coordination, supplier communication, and commercial inquiry
+            management across selected industrial and commercial sectors.
+          </p>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            Our work concentrates on five product categories: healthcare supplies, hospital and
+            medical equipment, light industrial machinery, industrial plant and maintenance
+            equipment, and heavy-duty tractor trucks. This focus allows us to respond to inquiries
+            with relevant, specific information instead of general promises.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold">Business Philosophy</h2>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            International trade depends on trust, and trust depends on clear communication. We
+            believe a professional trade partner should tell you exactly what is known, what is
+            uncertain, and what the realistic next step is. We do not invent customer numbers,
+            partnerships, or achievements; we build relationships through transparent inquiry
+            handling and consistent follow-up.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold">International Trade Orientation</h2>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            Iran's position between major markets in Asia, Europe, and the Gulf region creates
+            specific logistics and documentation considerations for cross-border trade. MrImporter
+            works within this environment daily, coordinating with suppliers and buyers who need a
+            reliable local business contact who understands both international expectations and
+            local trade practice.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold">Management</h2>
+          <div class="mt-4 flex flex-col sm:flex-row gap-6 items-start bg-navy-50 rounded-2xl p-6">
+            <div class="w-14 h-14 rounded-full bg-brand-600 text-white flex items-center justify-center text-xl font-extrabold shrink-0" aria-hidden="true">VG</div>
+            <div>
+              <p class="font-bold text-ink">Vahid Gholipoue &mdash; Management</p>
+              <p class="mt-2 text-sm text-ink-light leading-relaxed">
+                Vahid Gholipoue leads MrImporter's management and is a member of the Urmia Chamber
+                of Commerce, active in trade. Under his direction, the company emphasizes clear
+                business communication, careful supplier coordination, and a transparent inquiry
+                process for every customer.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold">Main Product Sectors</h2>
+          <ul class="mt-4 space-y-3 text-ink-light">
+            <li class="flex gap-3"><span class="text-brand-600 font-bold" aria-hidden="true">01</span><span><a href="/products/healthcare-supplies/" class="font-semibold text-ink hover:text-brand-700">Healthcare Supplies</a> &mdash; non-pharmaceutical hospital consumables and hygiene products.</span></li>
+            <li class="flex gap-3"><span class="text-brand-600 font-bold" aria-hidden="true">02</span><span><a href="/products/medical-equipment/" class="font-semibold text-ink hover:text-brand-700">Hospital &amp; Medical Equipment</a> &mdash; beds, diagnostic, laboratory, and monitoring equipment.</span></li>
+            <li class="flex gap-3"><span class="text-brand-600 font-bold" aria-hidden="true">03</span><span><a href="/products/industrial-machinery/" class="font-semibold text-ink hover:text-brand-700">Light Industrial Machinery</a> &mdash; workshop, packaging, and food-processing machines.</span></li>
+            <li class="flex gap-3"><span class="text-brand-600 font-bold" aria-hidden="true">04</span><span><a href="/products/industrial-plant-equipment/" class="font-semibold text-ink hover:text-brand-700">Industrial Plant &amp; Maintenance Equipment</a> &mdash; MRO supplies and plant-support equipment.</span></li>
+            <li class="flex gap-3"><span class="text-brand-600 font-bold" aria-hidden="true">05</span><span><a href="/products/tractor-trucks/" class="font-semibold text-ink hover:text-brand-700">Heavy-Duty Tractor Trucks</a> &mdash; tractor units for long-haul and regional freight.</span></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-extrabold">Our Business Communication Approach</h2>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            Every inquiry receives a direct, written response in professional business English.
+            We confirm what you need, explain what information is required to progress, and set
+            realistic expectations about timing and availability. Customers can reach us by email,
+            office phone, or WhatsApp, and quotation requests are handled through a simple,
+            structured process.
+          </p>
+          <p class="mt-4 text-ink-light leading-relaxed">
+            Alongside this website, we maintain a presence in the regional trade community through
+            resources such as
+            <a href="https://mrexporter.ir" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">Mrexporter.ir</a>,
+            <a href="https://hubsourcing.ir" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">Hubsourcing.ir</a>,
+            <a href="https://palude.ir" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">Palude.ir</a>, and
+            <a href="https://urummarkaz.ir" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">Urummarkaz.ir</a>.
+          </p>
+        </div>
+      </div>
+
+      <aside class="lg:col-span-1">
+        <div class="sticky top-24 bg-navy-50 rounded-2xl p-6 space-y-4">
+          <h3 class="text-lg font-extrabold">Company Details</h3>
+          <dl class="space-y-3 text-sm">
+            <div>
+              <dt class="font-semibold text-ink">Company</dt>
+              <dd class="text-ink-light">MrImporter</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-ink">Management</dt>
+              <dd class="text-ink-light">Vahid Gholipoue</dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-ink">Email</dt>
+              <dd><a href="mailto:sanat.abr@gmail.com" class="text-brand-700 hover:underline break-all">sanat.abr@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-ink">Mobile / WhatsApp</dt>
+              <dd><a href="tel:+989143403431" class="text-brand-700 hover:underline">+98 914 340 3431</a></dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-ink">Office Phone</dt>
+              <dd><a href="tel:+984433465524" class="text-brand-700 hover:underline">044 3346 5524</a></dd>
+            </div>
+            <div>
+              <dt class="font-semibold text-ink">Address</dt>
+              <dd class="text-ink-light">Azadegan Street, Tila Street, Urmia, West Azerbaijan Province, Iran</dd>
+            </div>
+          </dl>
+          <a href="/contact/" class="btn-primary w-full justify-center">Contact MrImporter</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <CTASection title="Ready to Discuss Your Trade Requirement?" />
+</PageLayout>

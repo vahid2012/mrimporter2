@@ -1,0 +1,262 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import ProductCard from '../components/ProductCard.astro';
+import SectionHeading from '../components/SectionHeading.astro';
+import CTASection from '../components/CTASection.astro';
+import categories from '../data/products';
+import { getCollection } from 'astro:content';
+
+const recentPosts = (await getCollection('blog'))
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const services = [
+  {
+    title: 'Import and Export Coordination',
+    description: 'Coordinating cross-border trade documentation, timelines, and communication between buyers and suppliers.',
+  },
+  {
+    title: 'Product Sourcing Assistance',
+    description: 'Helping procurement teams identify suitable products and suppliers across selected industrial and commercial sectors.',
+  },
+  {
+    title: 'Supplier Communication',
+    description: 'Managing clear, professional correspondence between international buyers and manufacturers or trading companies.',
+  },
+  {
+    title: 'Procurement Support',
+    description: 'Supporting quotation requests, specification reviews, and order coordination for business customers.',
+  },
+  {
+    title: 'Commercial Inquiry Management',
+    description: 'Handling trade inquiries professionally and responding with relevant product and supplier information.',
+  },
+  {
+    title: 'International Business Communication',
+    description: 'Bridging language and business-practice gaps so international transactions proceed with clarity.',
+  },
+];
+
+const whyUs = [
+  {
+    title: 'Clear Business Communication',
+    description: 'Professional correspondence in plain business English so every requirement and specification is understood.',
+  },
+  {
+    title: 'Professional Coordination',
+    description: 'Structured follow-up across suppliers, timelines, and documentation keeps your inquiry moving forward.',
+  },
+  {
+    title: 'Transparent Inquiry Process',
+    description: 'You see what we know: product details, supplier responses, and realistic next steps.',
+  },
+  {
+    title: 'Product-Focused Business Support',
+    description: 'Focused expertise across healthcare supplies, medical equipment, machinery, plant equipment, and tractor trucks.',
+  },
+  {
+    title: 'International Trade Orientation',
+    description: 'Based in Urmia, Iran, with an orientation toward cross-border trade and international business standards.',
+  },
+];
+
+const orgJsonLd = {
+  '@type': 'Organization',
+  '@id': 'https://mrimporter.ir/#organization',
+  name: 'MrImporter',
+  url: 'https://mrimporter.ir',
+  email: 'sanat.abr@gmail.com',
+  telephone: '+989143403431',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Azadegan Street, Tila Street',
+    addressLocality: 'Urmia',
+    addressRegion: 'West Azerbaijan Province',
+    addressCountry: 'IR',
+  },
+  founder: {
+    '@type': 'Person',
+    name: 'Vahid Gholipoue',
+    jobTitle: 'Management',
+  },
+};
+---
+
+<PageLayout frontmatter={{
+  title: 'Connecting Global Markets Through Reliable Trade Solutions',
+  description: 'MrImporter supports international business communication, product sourcing, procurement coordination, and import/export opportunities across selected industrial and commercial sectors.',
+  path: '/',
+  jsonLd: orgJsonLd,
+}}>
+  <!-- Hero -->
+  <section class="relative bg-navy-900 overflow-hidden">
+    <img
+      src="https://images.pexels.com/photos/31244440/pexels-photo-31244440.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&fit=crop"
+      alt="Container port with large cranes and cargo ships against a clear blue sky"
+      width="1920"
+      height="1080"
+      loading="eager"
+      fetchpriority="high"
+      decoding="async"
+      class="absolute inset-0 w-full h-full object-cover opacity-25"
+    />
+    <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/90 to-navy-900/60"></div>
+    <div class="container-site relative py-20 sm:py-28 lg:py-36">
+      <div class="max-w-2xl animate-fade-up">
+        <p class="badge bg-brand-600/15 text-brand-300 border border-brand-600/30 mb-6">International Import &amp; Export</p>
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-[1.1]">
+          Connecting Global Markets Through Reliable Trade Solutions
+        </h1>
+        <p class="mt-6 text-base sm:text-lg text-navy-100 leading-relaxed">
+          MrImporter supports international business communication, product sourcing, procurement
+          coordination, and import/export opportunities across selected industrial and commercial sectors.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-4">
+          <a href="/products/" class="btn-primary">Explore Our Products</a>
+          <a href="/request-a-quote/" class="btn-white">Request a Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Company Introduction -->
+  <section class="py-16 sm:py-24">
+    <div class="container-site grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <SectionHeading
+          eyebrow="Who We Are"
+          title="A Professional Trade Contact for International Buyers"
+          description="MrImporter is an Iran-based international trade company managed by Vahid Gholipoue, a member of the Urmia Chamber of Commerce with active involvement in trade."
+        />
+        <p class="mt-4 text-ink-light leading-relaxed">
+          We help importers, exporters, distributors, and procurement professionals communicate
+          clearly, evaluate suitable products, and coordinate cross-border transactions across five
+          focused product categories. Our approach is straightforward: understand your requirement,
+          identify suitable options, and keep every step of the inquiry transparent.
+        </p>
+        <a href="/about/" class="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-brand-700 hover:text-brand-800">
+          Learn more about MrImporter
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+        </a>
+      </div>
+      <div class="relative">
+        <img
+          src="https://images.pexels.com/photos/6918529/pexels-photo-6918529.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&fit=crop"
+          alt="Two businessmen in formal attire shaking hands during a professional meeting"
+          width="1200"
+          height="900"
+          loading="lazy"
+          decoding="async"
+          class="w-full h-auto object-cover rounded-2xl shadow-lg"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories -->
+  <section class="bg-navy-50 py-16 sm:py-24">
+    <div class="container-site">
+      <SectionHeading
+        eyebrow="Product Categories"
+        title="Five Focused Product Sectors"
+        description="We concentrate on five product categories where clear communication and careful supplier coordination add real value for our customers."
+        align="center"
+      />
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {categories.map((category, i) => (
+          <ProductCard category={category} loading={i < 3 ? 'eager' : 'lazy'} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="py-16 sm:py-24">
+    <div class="container-site">
+      <SectionHeading
+        eyebrow="Our Services"
+        title="Trade Services Built Around Clear Communication"
+        description="MrImporter provides coordination and communication services for international business customers. We do not promise unverified guarantees; we commit to professional process and transparent responses."
+        align="center"
+      />
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {services.map((service) => (
+          <div class="bg-white rounded-2xl border border-navy-100 p-6 hover:border-brand-600/40 hover:shadow-md transition-all duration-300">
+            <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center mb-4">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#239B56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                <path d="M3.27 6.96 12 12.01l8.73-5.05M12 22.08V12"></path>
+              </svg>
+            </div>
+            <h3 class="text-base font-bold text-ink">{service.title}</h3>
+            <p class="mt-2 text-sm text-ink-light leading-relaxed">{service.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Why MrImporter -->
+  <section class="bg-navy-900 py-16 sm:py-24">
+    <div class="container-site">
+      <SectionHeading
+        eyebrow="Why MrImporter?"
+        title="What Working With Us Looks Like"
+        align="center"
+      />
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+        {whyUs.map((item, i) => (
+          <div class="bg-navy-800 rounded-2xl p-6 border border-navy-700 hover:border-brand-600/50 transition-colors duration-300">
+            <span class="text-brand-400 text-2xl font-extrabold">{String(i + 1).padStart(2, '0')}</span>
+            <h3 class="mt-3 text-base font-bold text-white">{item.title}</h3>
+            <p class="mt-2 text-sm text-navy-200 leading-relaxed">{item.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Articles -->
+  <section class="py-16 sm:py-24">
+    <div class="container-site">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+        <SectionHeading
+          eyebrow="Trade Blog"
+          title="Latest Trade Articles"
+          description="Practical guidance on import/export processes, equipment evaluation, and international trade documentation."
+        />
+        <a href="/blog/" class="shrink-0 text-sm font-semibold text-brand-700 hover:text-brand-800 whitespace-nowrap">
+          All articles
+          <svg class="inline ml-1" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+        </a>
+      </div>
+      <div class="mt-10 grid gap-6 md:grid-cols-3">
+        {recentPosts.map((post) => (
+          <article class="group bg-white rounded-2xl border border-navy-100 overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300">
+            <a href={`/blog/${post.id}/`} class="block aspect-[16/9] overflow-hidden">
+              <img
+                src={post.data.image}
+                alt={post.data.imageAlt}
+                width="940"
+                height="529"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+            </a>
+            <div class="p-6">
+              <time datetime={post.data.pubDate.toISOString()} class="text-xs font-medium text-ink-muted">
+                {post.data.pubDate.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+              </time>
+              <h3 class="mt-2 text-base font-bold leading-snug">
+                <a href={`/blog/${post.id}/`} class="hover:text-brand-700 transition-colors">{post.data.title}</a>
+              </h3>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <CTASection />
+</PageLayout>

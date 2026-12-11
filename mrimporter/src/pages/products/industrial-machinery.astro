@@ -1,0 +1,169 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Light Industrial Machinery and Equipment | MrImporter',
+  description: 'MrImporter coordinates sourcing of light industrial machinery: workshop machines, packaging machinery, food processing equipment, and small industrial machines for production facilities.',
+  path: '/products/industrial-machinery/',
+  ogImage: 'https://images.pexels.com/photos/5532664/pexels-photo-5532664.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Products', item: 'https://mrimporter.ir/products/' },
+        { '@type': 'ListItem', position: 3, name: 'Light Industrial Machinery', item: 'https://mrimporter.ir/products/industrial-machinery/' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Light Industrial Machinery Sourcing Coordination',
+      serviceType: 'Industrial machine procurement, packaging and food processing machinery sourcing',
+      provider: { '@id': 'https://mrimporter.ir/#organization' },
+      areaServed: 'International',
+      description: 'Coordination and communication services for sourcing workshop machinery, packaging machinery, light manufacturing equipment, and food-processing machines.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What is light industrial machinery?', acceptedAnswer: { '@type': 'Answer', text: 'Light industrial machinery refers to smaller-scale production and workshop equipment, such as packaging machines, small manufacturing lines, food-processing machines, and workshop tools, typically used in small and medium-sized production facilities.' } },
+        { '@type': 'Question', name: 'What should I check before buying industrial machinery?', acceptedAnswer: { '@type': 'Answer', text: 'Check the machine capacity against your production volume, energy and utility requirements, installation space, spare parts availability, maintenance needs, and the completeness of technical specifications and documentation from the supplier.' } },
+        { '@type': 'Question', name: 'Do you manufacture machinery?', acceptedAnswer: { '@type': 'Answer', text: 'No. MrImporter is a trade coordination company. We help buyers communicate with machinery suppliers and coordinate quotations and documentation; we do not manufacture machines or hold exclusive manufacturing partnerships.' } },
+        { '@type': 'Question', name: 'How do I request a machinery quotation?', acceptedAnswer: { '@type': 'Answer', text: 'Use the Request a Quote page or contact MrImporter on WhatsApp at +98 914 340 3431 with the machine type, your production requirement, and destination country.' } },
+      ],
+    },
+  ],
+}}>
+  <PageHero
+    title="Light Industrial Machinery"
+    description="Workshop machinery, packaging equipment, food-processing machines, and small industrial machines, coordinated with clear specifications and supplier communication."
+    breadcrumb={[{ label: 'Products', href: '/products/' }, { label: 'Light Industrial Machinery' }]}
+    image="https://images.pexels.com/photos/5532664/pexels-photo-5532664.jpeg?auto=compress&cs=tinysrgb&w=1200&h=480&fit=crop"
+    imageAlt="Automated packaging line processing beverage cans in a modern factory"
+  />
+
+  <article class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl space-y-12">
+      <section>
+        <h2 class="text-2xl font-extrabold">Category Introduction</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Light industrial machinery sits between hand tools and heavy production lines: the
+          machines that small and medium manufacturers use every day to package products, process
+          food, assemble goods, and run workshop operations. For many buyers, especially those
+          building a new production capability, the hardest part is not finding a machine but
+          finding the right machine at the right specification, with a supplier who answers
+          technical questions clearly.
+        </p>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          MrImporter supports this process as an industrial machine procurement contact. We help
+          you define your requirement, communicate it to machinery suppliers, and coordinate the
+          quotation and documentation exchange until you have a decision-ready offer.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Machine Types</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Workshop machinery:</strong> lathes, drilling machines, cutting and bending equipment, and general workshop tools for metal and wood work.</li>
+          <li><strong>Packaging machinery:</strong> filling, sealing, wrapping, labeling, and carton-packing machines for food, cosmetics, and consumer goods.</li>
+          <li><strong>Food-processing machinery:</strong> mixing, cutting, baking, and processing equipment for small and medium food producers, subject to local food-safety regulation.</li>
+          <li><strong>Light manufacturing equipment:</strong> small production lines and assembly-support machines for light industry.</li>
+          <li><strong>General production equipment:</strong> compressors, small presses, and utility machines that support daily production.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Applications</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          These machines serve workshops, contract manufacturers, food producers, packaging
+          companies, and small factories across many sectors. Typical buyers include businesses
+          setting up a new production line, expanding capacity, or replacing aging equipment.
+          Because most light industrial machines have long service lives, buyers often weigh
+          purchase price against energy consumption, maintenance effort, and the availability of
+          consumables and spare parts over time.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Capacity, Energy, and Technical Specifications</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Machine capacity should be evaluated against realistic production volume, not peak
+          claims. Ask suppliers for throughput figures at normal operating speed, power
+          consumption per hour of operation, and the utilities the machine requires (electricity
+          phase, compressed air, water). Request a written technical specification sheet covering
+          dimensions, weight, power supply, and material contact surfaces where relevant. These
+          documents make offers comparable and prevent disputes later in the import process.
+          MrImporter does not invent machine specifications; we coordinate the exchange of
+          supplier-provided technical data.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Installation and Maintenance Considerations</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Site preparation:</strong> confirm floor loading, space, and utility connections before the machine ships.</li>
+          <li><strong>Commissioning:</strong> clarify who installs and commissions the machine, and what training is included.</li>
+          <li><strong>Spare parts:</strong> agree which spare parts ship with the machine and how replacements are ordered later.</li>
+          <li><strong>Maintenance plan:</strong> request the manufacturer's maintenance schedule and keep service records from day one.</li>
+          <li><strong>Safety:</strong> confirm the machine ships with required guards, emergency stops, and instructions in a language your operators read.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-6">
+          <div>
+            <h3 class="font-bold text-ink">What is light industrial machinery?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Light industrial machinery refers to smaller-scale production and workshop
+              equipment, such as packaging machines, small manufacturing lines, food-processing
+              machines, and workshop tools, typically used in small and medium-sized production
+              facilities.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What should I check before buying industrial machinery?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Check the machine capacity against your production volume, energy and utility
+              requirements, installation space, spare parts availability, maintenance needs, and
+              the completeness of technical specifications from the supplier.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Do you manufacture machinery?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              No. MrImporter is a trade coordination company. We help buyers communicate with
+              machinery suppliers and coordinate quotations and documentation; we do not
+              manufacture machines or hold exclusive manufacturing partnerships.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">How do I request a machinery quotation?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Use our
+              <a href="/request-a-quote/" class="text-brand-700 font-medium hover:underline">Request a Quote</a>
+              page or contact us on WhatsApp at
+              <a href="https://wa.me/989143403431" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">+98 914 340 3431</a>
+              with the machine type, your production requirement, and destination country.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-navy-50 rounded-2xl p-8">
+        <h2 class="text-xl font-extrabold">Related Pages</h2>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="/products/industrial-plant-equipment/" class="text-brand-700 font-medium hover:underline">Industrial Plant &amp; Maintenance Equipment</a></li>
+          <li><a href="/products/" class="text-brand-700 font-medium hover:underline">All Product Categories</a></li>
+          <li><a href="/blog/evaluate-machinery-specifications/" class="text-brand-700 font-medium hover:underline">Guide: Evaluating Machinery Specifications</a></li>
+          <li><a href="/request-a-quote/" class="text-brand-700 font-medium hover:underline">Request a Quote</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <CTASection title="Request a Machinery Quotation" subtitle="Describe the machine and your production target. We will coordinate the inquiry with suitable machinery suppliers." />
+</PageLayout>

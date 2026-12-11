@@ -1,0 +1,181 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Healthcare Supplies for Hospitals | MrImporter',
+  description: 'MrImporter supports procurement of healthcare supplies: hospital medical consumables, hygiene products, PPE, and patient-care supplies with supplier coordination and documentation support.',
+  path: '/products/healthcare-supplies/',
+  ogImage: 'https://images.pexels.com/photos/7722685/pexels-photo-7722685.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Products', item: 'https://mrimporter.ir/products/' },
+        { '@type': 'ListItem', position: 3, name: 'Healthcare Supplies', item: 'https://mrimporter.ir/products/healthcare-supplies/' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Healthcare Supplies Sourcing and Procurement Coordination',
+      serviceType: 'Healthcare supply sourcing, hospital consumables procurement coordination',
+      provider: { '@id': 'https://mrimporter.ir/#organization' },
+      areaServed: 'International',
+      description: 'Coordination and communication services for sourcing non-pharmaceutical healthcare supplies and general hospital consumables.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What are healthcare supplies?', acceptedAnswer: { '@type': 'Answer', text: 'Healthcare supplies are non-pharmaceutical consumable products used in hospitals and clinics, including hygiene products, personal protective equipment, wound care materials, and general patient-care items.' } },
+        { '@type': 'Question', name: 'Do you source medicines or pharmaceutical products?', acceptedAnswer: { '@type': 'Answer', text: 'No. MrImporter focuses exclusively on non-pharmaceutical healthcare supplies and general hospital consumables. We do not facilitate sourcing of prescription medicines, controlled substances, or restricted pharmaceutical products.' } },
+        { '@type': 'Question', name: 'What documentation should healthcare supply buyers request?', acceptedAnswer: { '@type': 'Answer', text: 'Buyers should request product specifications, material safety and composition details, manufacturing and expiry dates, packaging and labeling information, and any applicable quality management certificates from the manufacturer.' } },
+        { '@type': 'Question', name: 'How do I request a quotation for hospital consumables?', acceptedAnswer: { '@type': 'Answer', text: 'Use the Request a Quote page or contact MrImporter on WhatsApp at +98 914 340 3431 with your product list, estimated quantities, and destination country.' } },
+      ],
+    },
+  ],
+}}>
+  <PageHero
+    title="Healthcare Supplies"
+    description="Non-pharmaceutical healthcare supplies and general hospital consumables, coordinated with clear documentation and professional supplier communication."
+    breadcrumb={[{ label: 'Products', href: '/products/' }, { label: 'Healthcare Supplies' }]}
+    image="https://images.pexels.com/photos/7722685/pexels-photo-7722685.jpeg?auto=compress&cs=tinysrgb&w=1200&h=480&fit=crop"
+    imageAlt="Flat lay of first aid supplies including gloves, face mask, and scissors on a light surface"
+  />
+
+  <article class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl space-y-12">
+      <section>
+        <h2 class="text-2xl font-extrabold">Category Introduction</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Healthcare supplies form the everyday operating foundation of hospitals, clinics, and
+          medical centers. Unlike capital equipment, these are consumable products that facilities
+          reorder continuously: examination gloves, face masks, hygiene materials, wound-care
+          items, and general patient-care supplies. Because consumption is constant, procurement
+          teams need a reliable supply chain, consistent product quality, and accurate delivery
+          planning.
+        </p>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          MrImporter supports healthcare procurement teams by coordinating communication with
+          suppliers of non-pharmaceutical healthcare products. We help you present your
+          requirements clearly, review supplier responses, and keep the inquiry process
+          transparent from first contact to delivery coordination.
+        </p>
+        <p class="mt-4 text-sm bg-brand-50 border border-brand-200 rounded-lg p-4 text-ink leading-relaxed">
+          <strong>Scope note:</strong> This category covers non-pharmaceutical healthcare supplies
+          and general hospital consumables only. MrImporter does not facilitate the sourcing of
+          prescription medicines, controlled substances, or restricted pharmaceutical products.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Product Types</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Hospital medical consumables and medical disposable supplies typically fall into these
+          groups:
+        </p>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Personal protective equipment (PPE):</strong> examination gloves, surgical masks, respirators, protective gowns, and face shields.</li>
+          <li><strong>Hospital hygiene supplies:</strong> surface disinfectant products, hand hygiene items, waste liners, and cleaning consumables for clinical areas.</li>
+          <li><strong>Wound care and dressings:</strong> gauze, bandages, adhesive dressings, and related first-aid materials.</li>
+          <li><strong>General patient-care supplies:</strong> bed liners, underpads, patient bibs, and disposable bedding items.</li>
+          <li><strong>Consumable clinical accessories:</strong> syringes and related single-use accessories supplied for general clinical use, subject to local regulation.</li>
+          <li><strong>Infection-control consumables:</strong> items used in daily infection-prevention routines in wards and outpatient areas.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Applications</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          These supplies are used across hospitals, outpatient clinics, diagnostic laboratories,
+          dental practices, elderly-care facilities, and emergency medical services. Procurement
+          volumes and product mixes differ by facility type: a surgical center consumes high
+          volumes of sterile consumables, while a laboratory may prioritize protective equipment
+          and specimen-handling supplies. Distributors and wholesalers also source hospital
+          consumables in bulk for resale to regional healthcare providers.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Important Selection Considerations</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          When evaluating healthcare supply procurement options, consider:
+        </p>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>Intended use and applicable local regulation</strong> in the destination market; requirements differ between countries and product classes.</li>
+          <li><strong>Material specifications</strong> such as glove material (nitrile, latex, vinyl), mask filtration class, and gown protection level.</li>
+          <li><strong>Packaging and labeling:</strong> sterile packaging integrity, batch numbering, expiry dating, and multilingual labeling where needed.</li>
+          <li><strong>Shelf life and storage:</strong> consumables with limited shelf life require stock rotation planning and appropriate warehouse conditions.</li>
+          <li><strong>Order continuity:</strong> recurring consumption makes supplier reliability and repeat-order terms as important as unit price.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Quality and Compliance Considerations</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Healthcare supplies are regulated products in nearly every market. Before committing to
+          an order, buyers should verify the manufacturer's quality documentation, request
+          evidence of applicable quality management systems, and confirm the product's
+          regulatory status in the destination country. Ask for batch samples where feasible,
+          review composition and safety data, and confirm labeling accuracy before shipment.
+          MrImporter coordinates the exchange of this documentation between buyers and suppliers;
+          we do not issue medical approvals or certifications ourselves.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-6">
+          <div>
+            <h3 class="font-bold text-ink">What are healthcare supplies?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Healthcare supplies are non-pharmaceutical consumable products used in hospitals and
+              clinics, including hygiene products, personal protective equipment, wound-care
+              materials, and general patient-care items.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Do you source medicines or pharmaceutical products?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              No. MrImporter focuses exclusively on non-pharmaceutical healthcare supplies and
+              general hospital consumables. We do not facilitate sourcing of prescription
+              medicines, controlled substances, or restricted pharmaceutical products.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What documentation should healthcare supply buyers request?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Buyers should request product specifications, material and composition details,
+              manufacturing and expiry dates, packaging and labeling information, and any
+              applicable quality management certificates from the manufacturer.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">How do I request a quotation for hospital consumables?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Use our
+              <a href="/request-a-quote/" class="text-brand-700 font-medium hover:underline">Request a Quote</a>
+              page or contact us on WhatsApp at
+              <a href="https://wa.me/989143403431" target="_blank" rel="noopener noreferrer" class="text-brand-700 font-medium hover:underline">+98 914 340 3431</a>
+              with your product list, estimated quantities, and destination country.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-navy-50 rounded-2xl p-8">
+        <h2 class="text-xl font-extrabold">Related Pages</h2>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="/products/medical-equipment/" class="text-brand-700 font-medium hover:underline">Hospital &amp; Medical Equipment</a></li>
+          <li><a href="/products/" class="text-brand-700 font-medium hover:underline">All Product Categories</a></li>
+          <li><a href="/blog/hospital-equipment-selection/" class="text-brand-700 font-medium hover:underline">Guide: Selecting Hospital Equipment</a></li>
+          <li><a href="/blog/quality-documentation-international-trade/" class="text-brand-700 font-medium hover:underline">Guide: Quality Documentation in Trade</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <CTASection title="Need a Healthcare Supplies Quotation?" subtitle="Send your product list, estimated quantities, and destination country. We will respond with supplier options and realistic next steps." />
+</PageLayout>

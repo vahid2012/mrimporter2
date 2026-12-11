@@ -1,0 +1,175 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/PageHero.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Contact Us | MrImporter',
+  description: 'Contact MrImporter: email sanat.abr@gmail.com, WhatsApp +98 914 340 3431, office phone 044 3346 5524. Based in Urmia, West Azerbaijan Province, Iran.',
+  path: '/contact/',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Contact Us', item: 'https://mrimporter.ir/contact/' },
+      ],
+    },
+    {
+      '@type': 'ContactPage',
+      name: 'Contact MrImporter',
+      url: 'https://mrimporter.ir/contact/',
+      mainEntity: { '@id': 'https://mrimporter.ir/#organization' },
+    },
+  ],
+}}>
+  <PageHero
+    title="Contact MrImporter"
+    description="Send us your trade inquiry by email, WhatsApp, or phone. We respond to business inquiries in professional English."
+    breadcrumb={[{ label: 'Contact Us' }]}
+  />
+
+  <section class="py-16 sm:py-20">
+    <div class="container-site grid lg:grid-cols-5 gap-10">
+      <!-- Contact details -->
+      <div class="lg:col-span-2 space-y-4">
+        <div class="bg-white rounded-2xl border border-navy-100 p-6 flex gap-4 items-start">
+          <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#239B56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+          </div>
+          <div>
+            <h2 class="font-bold text-ink">Email</h2>
+            <a href="mailto:sanat.abr@gmail.com" class="text-sm text-brand-700 font-medium hover:underline break-all">sanat.abr@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-navy-100 p-6 flex gap-4 items-start">
+          <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7.9-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.3-1l.4-.6c0-.2 0-.3-.1-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.9 4.5 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.3Z"/></svg>
+          </div>
+          <div>
+            <h2 class="font-bold text-ink">Mobile / WhatsApp</h2>
+            <a href="https://wa.me/989143403431" target="_blank" rel="noopener noreferrer" class="text-sm text-brand-700 font-medium hover:underline">+98 914 340 3431</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-navy-100 p-6 flex gap-4 items-start">
+          <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#239B56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          </div>
+          <div>
+            <h2 class="font-bold text-ink">Office Phone</h2>
+            <a href="tel:+984433465524" class="text-sm text-brand-700 font-medium hover:underline">044 3346 5524</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-navy-100 p-6 flex gap-4 items-start">
+          <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center shrink-0" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#239B56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          </div>
+          <div>
+            <h2 class="font-bold text-ink">Address</h2>
+            <p class="text-sm text-ink-light mt-1 leading-relaxed">Azadegan Street, Tila Street, Urmia, West Azerbaijan Province, Iran</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact form -->
+      <div class="lg:col-span-3">
+        <div class="bg-white rounded-2xl border border-navy-100 shadow-sm p-6 sm:p-10">
+          <h2 class="text-2xl font-extrabold">Send a Business Inquiry</h2>
+          <p class="mt-2 text-sm text-ink-light">
+            Tell us briefly what you need. Like our quotation form, this form prepares your message
+            for WhatsApp — it does not store your data.
+          </p>
+
+          <form id="contact-form" class="mt-8" novalidate>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="c-name" class="label">Full Name <span class="text-flagred-500" aria-hidden="true">*</span></label>
+                <input type="text" id="c-name" name="name" required autocomplete="name" class="input" placeholder="Your name" />
+                <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="c-name-error">Please enter your name.</p>
+              </div>
+              <div>
+                <label for="c-email" class="label">Business Email <span class="text-flagred-500" aria-hidden="true">*</span></label>
+                <input type="email" id="c-email" name="email" required autocomplete="email" class="input" placeholder="you@company.com" />
+                <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="c-email-error">Please enter a valid email address.</p>
+              </div>
+            </div>
+            <div class="mt-5">
+              <label for="c-subject" class="label">Subject <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <input type="text" id="c-subject" name="subject" required class="input" placeholder="e.g. Sourcing inquiry for packaging machinery" />
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="c-subject-error">Please enter a subject.</p>
+            </div>
+            <div class="mt-5">
+              <label for="c-message" class="label">Message <span class="text-flagred-500" aria-hidden="true">*</span></label>
+              <textarea id="c-message" name="message" rows="5" required class="input" placeholder="Describe your inquiry: products, quantities, timeline, destination."></textarea>
+              <p class="error-msg hidden mt-1.5 text-sm text-flagred-600" id="c-message-error">Please enter your message.</p>
+            </div>
+            <button type="submit" class="btn-primary w-full justify-center mt-8 text-base">Continue to WhatsApp</button>
+            <p class="mt-4 text-xs text-ink-muted text-center">
+              This form does not store your data. You must press Send in WhatsApp to deliver your message.
+            </p>
+          </form>
+
+          <div id="contact-success" class="hidden text-center py-8" role="status">
+            <div class="w-14 h-14 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center mx-auto" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+            </div>
+            <h3 class="mt-4 text-xl font-extrabold text-ink">Your message is ready</h3>
+            <p class="mt-2 text-sm text-ink-light max-w-md mx-auto">
+              WhatsApp should have opened with your message. Please press <strong>Send</strong> in
+              WhatsApp to deliver it to MrImporter.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const form = document.getElementById('contact-form') as HTMLFormElement | null;
+
+    function showError(id: string, show: boolean) {
+      const el = document.getElementById(`${id}-error`);
+      if (el) el.classList.toggle('hidden', !show);
+    }
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const fields = ['c-name', 'c-email', 'c-subject', 'c-message'];
+        let valid = true;
+
+        for (const field of fields) {
+          const input = document.getElementById(field) as HTMLInputElement | HTMLTextAreaElement | null;
+          if (!input) continue;
+          const ok = input.value.trim() !== '' && input.checkValidity();
+          showError(field, !ok);
+          if (!ok && valid) input.focus();
+          if (!ok) valid = false;
+        }
+
+        if (!valid) return;
+
+        const get = (id: string) => (document.getElementById(id) as HTMLInputElement)?.value?.trim() || '';
+        const message = [
+          'New Business Inquiry - MrImporter',
+          '',
+          `Name: ${get('c-name')}`,
+          `Email: ${get('c-email')}`,
+          `Subject: ${get('c-subject')}`,
+          '',
+          get('c-message'),
+        ].join('\n');
+
+        const url = `https://wa.me/989143403431?text=${encodeURIComponent(message)}`;
+        window.open(url, '_blank', 'noopener');
+
+        form.classList.add('hidden');
+        document.getElementById('contact-success')?.classList.remove('hidden');
+      });
+    }
+  </script>
+</PageLayout>

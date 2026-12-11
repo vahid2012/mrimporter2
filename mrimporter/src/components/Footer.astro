@@ -1,0 +1,93 @@
+---
+import Logo from './Logo.astro';
+
+const year = new Date().getFullYear();
+
+const products = [
+  { label: 'Healthcare Supplies', href: '/products/healthcare-supplies/' },
+  { label: 'Hospital & Medical Equipment', href: '/products/medical-equipment/' },
+  { label: 'Light Industrial Machinery', href: '/products/industrial-machinery/' },
+  { label: 'Industrial Plant & Maintenance Equipment', href: '/products/industrial-plant-equipment/' },
+  { label: 'Heavy-Duty Tractor Trucks', href: '/products/tractor-trucks/' },
+];
+
+const company = [
+  { label: 'About Us', href: '/about/' },
+  { label: 'Products', href: '/products/' },
+  { label: 'Trade Blog', href: '/blog/' },
+  { label: 'Contact Us', href: '/contact/' },
+  { label: 'Request a Quote', href: '/request-a-quote/' },
+];
+---
+
+<footer class="bg-navy-900 text-navy-100 mt-auto">
+  <div class="container-site py-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+    <div class="space-y-4">
+      <Logo variant="dark" />
+      <p class="text-sm leading-relaxed text-navy-200">
+        MrImporter supports international business communication, product sourcing, procurement
+        coordination, and import/export opportunities across selected industrial and commercial sectors.
+      </p>
+      <p class="text-xs text-navy-300">Management: Vahid Gholipoue</p>
+    </div>
+
+    <nav aria-label="Product categories">
+      <h3 class="text-white text-sm font-semibold uppercase tracking-wider mb-4">Products</h3>
+      <ul class="space-y-2.5 text-sm">
+        {products.map((p) => (
+          <li><a href={p.href} class="text-navy-200 hover:text-white transition-colors">{p.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <nav aria-label="Company pages">
+      <h3 class="text-white text-sm font-semibold uppercase tracking-wider mb-4">Company</h3>
+      <ul class="space-y-2.5 text-sm">
+        {company.map((p) => (
+          <li><a href={p.href} class="text-navy-200 hover:text-white transition-colors">{p.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+
+    <div>
+      <h3 class="text-white text-sm font-semibold uppercase tracking-wider mb-4">Contact</h3>
+      <ul class="space-y-2.5 text-sm text-navy-200">
+        <li>
+          <a href="mailto:sanat.abr@gmail.com" class="hover:text-white transition-colors break-all">sanat.abr@gmail.com</a>
+        </li>
+        <li>
+          <a href="tel:+989143403431" class="hover:text-white transition-colors">Mobile / WhatsApp: +98 914 340 3431</a>
+        </li>
+        <li>
+          <a href="tel:+984433465524" class="hover:text-white transition-colors">Office: 044 3346 5524</a>
+        </li>
+        <li class="text-navy-300">
+          Azadegan Street, Tila Street, Urmia, West Azerbaijan Province, Iran
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="border-t border-navy-800">
+    <div class="container-site py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-navy-300">
+      <p>&copy; {year} MrImporter. All rights reserved.</p>
+      <p>
+        Related trade resources:
+        <a href="https://mrexporter.ir" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-2">Mrexporter.ir</a>,
+        <a href="https://hubsourcing.ir" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-2">Hubsourcing.ir</a>,
+        <a href="https://palude.ir" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-2">Palude.ir</a>,
+        <a href="https://urummarkaz.ir" target="_blank" rel="noopener noreferrer" class="hover:text-white underline underline-offset-2">Urummarkaz.ir</a>
+      </p>
+    </div>
+  </div>
+</footer>
+
+<a
+  href="tel:+989143403431"
+  aria-label="Call MrImporter"
+  class="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-brand-600 text-white shadow-lg shadow-brand-600/30 transition-all hover:bg-brand-700 hover:scale-105 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-600 focus-visible:ring-offset-2"
+>
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+  </svg>
+</a>

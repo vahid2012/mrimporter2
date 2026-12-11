@@ -1,0 +1,172 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import CTASection from '../../components/CTASection.astro';
+---
+
+<PageLayout frontmatter={{
+  title: 'Industrial Plant and Maintenance Equipment | MrImporter',
+  description: 'MrImporter coordinates sourcing of industrial plant equipment and MRO supplies: maintenance equipment, industrial tools, mechanical components, and non-hazardous plant utility equipment.',
+  path: '/products/industrial-plant-equipment/',
+  ogImage: 'https://images.pexels.com/photos/2760241/pexels-photo-2760241.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop',
+  jsonLd: [
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://mrimporter.ir/' },
+        { '@type': 'ListItem', position: 2, name: 'Products', item: 'https://mrimporter.ir/products/' },
+        { '@type': 'ListItem', position: 3, name: 'Industrial Plant and Maintenance Equipment', item: 'https://mrimporter.ir/products/industrial-plant-equipment/' },
+      ],
+    },
+    {
+      '@type': 'Service',
+      name: 'Industrial Plant and Maintenance Equipment Sourcing Coordination',
+      serviceType: 'MRO industrial supplies procurement, factory maintenance equipment sourcing',
+      provider: { '@id': 'https://mrimporter.ir/#organization' },
+      areaServed: 'International',
+      description: 'Coordination and communication services for sourcing general maintenance equipment, industrial tools, mechanical components, and non-hazardous plant utility equipment.',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        { '@type': 'Question', name: 'What is MRO in industrial procurement?', acceptedAnswer: { '@type': 'Answer', text: 'MRO stands for maintenance, repair, and operations. It covers the equipment, tools, spare parts, and consumables a factory needs to keep its machines and utilities running, separate from the raw materials used in production itself.' } },
+        { '@type': 'Question', name: 'What types of plant equipment do you coordinate?', acceptedAnswer: { '@type': 'Answer', text: 'MrImporter coordinates inquiries for general maintenance equipment, workshop support equipment, industrial tools, general mechanical components, and non-hazardous plant utility equipment.' } },
+        { '@type': 'Question', name: 'Do you source hazardous chemicals or provide industrial process instructions?', acceptedAnswer: { '@type': 'Answer', text: 'No. This category covers general maintenance and non-hazardous plant-support equipment only. MrImporter does not source hazardous chemicals and does not provide operational instructions for dangerous industrial processes.' } },
+        { '@type': 'Question', name: 'Why is maintenance documentation important?', acceptedAnswer: { '@type': 'Answer', text: 'Maintenance documentation records what was inspected, replaced, or repaired and when. It supports safe operation, warranty claims, audit requirements, and sensible spare-part stocking decisions.' } },
+      ],
+    },
+  ],
+}}>
+  <PageHero
+    title="Industrial Plant & Maintenance Equipment"
+    description="General maintenance equipment, industrial tools, mechanical components, and non-hazardous plant utility equipment for factories and MRO teams."
+    breadcrumb={[{ label: 'Products', href: '/products/' }, { label: 'Industrial Plant & Maintenance Equipment' }]}
+    image="https://images.pexels.com/photos/2760241/pexels-photo-2760241.jpeg?auto=compress&cs=tinysrgb&w=1200&h=480&fit=crop"
+    imageAlt="Engineer in a high-visibility vest and hard hat inspecting large machinery in a factory"
+  />
+
+  <article class="py-16 sm:py-20">
+    <div class="container-site max-w-3xl space-y-12">
+      <section>
+        <h2 class="text-2xl font-extrabold">Category Introduction</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Every factory has two kinds of purchasing: the machines that make the product, and
+          everything that keeps those machines running. The second category — maintenance, repair,
+          and operations (MRO) — is easy to underestimate until a bearing fails or a compressor
+          stops, and production waits on a spare part. Plants that plan their MRO supply chain
+          deliberately lose less time to unplanned stoppages.
+        </p>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          MrImporter works as an industrial plant equipment supplier contact for maintenance and
+          procurement teams, coordinating sourcing of non-hazardous plant-support equipment and
+          general industrial maintenance supplies. We help you describe your requirement
+          precisely, and we coordinate supplier responses into offers you can actually compare.
+        </p>
+        <p class="mt-4 text-sm bg-brand-50 border border-brand-200 rounded-lg p-4 text-ink leading-relaxed">
+          <strong>Scope note:</strong> This category covers general maintenance and non-hazardous
+          plant-support equipment only. MrImporter does not source hazardous chemicals and does
+          not provide operational instructions for dangerous industrial processes.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Equipment Types</h2>
+        <ul class="mt-4 space-y-2.5 text-ink-light list-disc list-inside">
+          <li><strong>General maintenance equipment:</strong> portable tools and equipment used for routine plant upkeep and repair work.</li>
+          <li><strong>Workshop support equipment:</strong> workbenches, lifting supports, and service equipment for on-site maintenance workshops.</li>
+          <li><strong>Industrial tools:</strong> hand tools, power tools, and measuring instruments used by maintenance technicians.</li>
+          <li><strong>General mechanical components:</strong> bearings, fasteners, belts, seals, and other commonly replaced mechanical parts.</li>
+          <li><strong>Non-hazardous plant utility equipment:</strong> pumps, fans, and general utility hardware that support factory operations without hazardous-media handling.</li>
+          <li><strong>MRO consumables:</strong> lubrication supplies for general machinery, cleaning materials for plant use, and similar recurring items.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">General Applications</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          This equipment serves manufacturing plants, food and beverage facilities, packaging
+          operations, workshops, and building-maintenance teams. Typical buyers include
+          maintenance managers planning spares for critical machines, procurement teams
+          consolidating MRO suppliers, and contractors fitting out new workshop facilities.
+          Because MRO purchasing is recurring, relationships and consistent documentation matter
+          as much as any single order.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Equipment Inspection Considerations</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Before accepting industrial equipment or spare parts, maintenance teams should inspect
+          deliveries against the purchase specification: verify model and part numbers, check
+          condition of protective packaging, confirm quantity, and record serial or batch
+          numbers. For replacement components, confirm compatibility with the installed machine
+          before the part leaves the warehouse. Where suppliers provide inspection or test
+          reports, keep them with the plant's maintenance file.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Maintenance Documentation and Safety Standards</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">
+          Good maintenance documentation is simple: what was done, when, by whom, and with which
+          parts. Keep purchase records, supplier datasheets, and inspection notes together so
+          warranty claims and audits are straightforward. For safety, buy tools and equipment
+          that meet recognized quality and safety standards applicable in your market, verify
+          guarding and emergency features on powered equipment, and train staff on safe use.
+          MrImporter coordinates the paperwork between buyer and supplier; safety compliance in
+          your workplace remains the responsibility of your operation.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="text-2xl font-extrabold">Frequently Asked Questions</h2>
+        <div class="mt-6 space-y-6">
+          <div>
+            <h3 class="font-bold text-ink">What is MRO in industrial procurement?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              MRO stands for maintenance, repair, and operations. It covers the equipment, tools,
+              spare parts, and consumables a factory needs to keep its machines and utilities
+              running, separate from the raw materials used in production itself.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">What types of plant equipment do you coordinate?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              MrImporter coordinates inquiries for general maintenance equipment, workshop support
+              equipment, industrial tools, general mechanical components, and non-hazardous plant
+              utility equipment.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Do you source hazardous chemicals or provide industrial process instructions?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              No. This category covers general maintenance and non-hazardous plant-support
+              equipment only. We do not source hazardous chemicals and do not provide operational
+              instructions for dangerous industrial processes.
+            </p>
+          </div>
+          <div>
+            <h3 class="font-bold text-ink">Why is maintenance documentation important?</h3>
+            <p class="mt-2 text-ink-light text-sm leading-relaxed">
+              Maintenance documentation records what was inspected, replaced, or repaired and
+              when. It supports safe operation, warranty claims, audit requirements, and sensible
+              spare-part stocking decisions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bg-navy-50 rounded-2xl p-8">
+        <h2 class="text-xl font-extrabold">Related Pages</h2>
+        <ul class="mt-4 grid sm:grid-cols-2 gap-2 text-sm">
+          <li><a href="/products/industrial-machinery/" class="text-brand-700 font-medium hover:underline">Light Industrial Machinery</a></li>
+          <li><a href="/products/" class="text-brand-700 font-medium hover:underline">All Product Categories</a></li>
+          <li><a href="/blog/evaluate-machinery-specifications/" class="text-brand-700 font-medium hover:underline">Guide: Evaluating Machinery Specifications</a></li>
+          <li><a href="/blog/quality-documentation-international-trade/" class="text-brand-700 font-medium hover:underline">Guide: Quality Documentation in Trade</a></li>
+        </ul>
+      </section>
+    </div>
+  </article>
+
+  <CTASection title="Request a Plant Equipment Quotation" subtitle="List the equipment, tools, or spare parts your plant needs. We will coordinate the inquiry and bring you supplier responses." />
+</PageLayout>

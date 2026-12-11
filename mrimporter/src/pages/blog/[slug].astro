@@ -1,0 +1,148 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import { getCollection, render } from 'astro:content';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+
+const SITE = 'https://mrimporter.ir';
+const fmt = (d: Date) =>
+  d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+
+const articleJsonLd = {
+  '@type': 'Article',
+  headline: post.data.title,
+  description: post.data.description,
+  image: post.data.image,
+  datePublished: post.data.pubDate.toISOString(),
+  author: { '@type': 'Organization', name: 'MrImporter', url: SITE },
+  publisher: { '@id': `${SITE}/#organization` },
+  mainEntityOfPage: `${SITE}/blog/${post.id}/`,
+};
+
+const breadcrumbJsonLd = {
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
+    { '@type': 'ListItem', position: 2, name: 'Trade Blog', item: `${SITE}/blog/` },
+    { '@type': 'ListItem', position: 3, name: post.data.title, item: `${SITE}/blog/${post.id}/` },
+  ],
+};
+---
+
+<PageLayout frontmatter={{
+  title: `${post.data.title} | MrImporter`,
+  description: post.data.description,
+  path: `/blog/${post.id}/`,
+  ogImage: post.data.image,
+  ogType: 'article',
+  publishedTime: post.data.pubDate.toISOString(),
+  jsonLd: [articleJsonLd, breadcrumbJsonLd],
+}}>
+  <article class="py-14 sm:py-20">
+    <div class="container-site max-w-3xl">
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex flex-wrap items-center gap-1.5 text-sm text-ink-muted">
+          <li><a href="/" class="hover:text-brand-700">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li><a href="/blog/" class="hover:text-brand-700">Trade Blog</a></li>
+          <li aria-hidden="true">/</li>
+          <li><span aria-current="page" class="text-ink font-medium">{post.data.title}</span></li>
+        </ol>
+      </nav>
+
+      <header>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.15]">{post.data.title}</h1>
+        <p class="mt-4 flex items-center gap-3 text-sm text-ink-muted">
+          <span>By <strong class="text-ink">MrImporter</strong></span>
+          <span aria-hidden="true">&middot;</span>
+          <time datetime={post.data.pubDate.toISOString()}>{fmt(post.data.pubDate)}</time>
+        </p>
+      </header>
+
+      <img
+        src={post.data.image}
+        alt={post.data.imageAlt}
+        width="1200"
+        height="675"
+        loading="eager"
+        decoding="async"
+        class="mt-8 w-full h-auto object-cover rounded-2xl"
+      />
+
+      <div class="prose-article mt-10 text-ink-light text-base sm:text-lg leading-relaxed space-y-5">
+        <Content />
+      </div>
+
+      <div class="mt-12 bg-navy-50 rounded-2xl p-8 text-center">
+        <h2 class="text-xl font-extrabold text-ink">Discuss Your Trade Requirement</h2>
+        <p class="mt-2 text-sm text-ink-light">Send your inquiry and receive a professional, structured response from MrImporter.</p>
+        <div class="mt-5 flex flex-col sm:flex-row justify-center gap-3">
+          <a href="/request-a-quote/" class="btn-primary">Request a Quote</a>
+          <a href="/blog/" class="btn-outline">More Articles</a>
+        </div>
+      </div>
+    </div>
+  </article>
+</PageLayout>
+
+<style is:global>
+  .prose-article h2 {
+    margin-top: 2.5rem;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 800;
+    color: #202B36;
+  }
+  .prose-article h3 {
+    margin-top: 2rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+    color: #202B36;
+  }
+  .prose-article a {
+    color: #14653C;
+    font-weight: 500;
+    text-decoration-line: underline;
+  }
+  .prose-article a:hover {
+    color: #0A3A23;
+  }
+  .prose-article ul {
+    list-style: disc inside;
+  }
+  .prose-article ol {
+    list-style: decimal inside;
+  }
+  .prose-article li {
+    margin-top: 0.5rem;
+  }
+  .prose-article table {
+    width: 100%;
+    font-size: 0.875rem;
+    margin: 1.5rem 0;
+    border-collapse: collapse;
+  }
+  .prose-article th {
+    text-align: left;
+    font-weight: 600;
+    padding: 0.75rem;
+    background: #F4F6F8;
+    border: 1px solid #E5EAEE;
+  }
+  .prose-article td {
+    padding: 0.75rem;
+    border: 1px solid #E5EAEE;
+  }
+</style>
