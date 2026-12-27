@@ -2,10 +2,14 @@
 interface Props {
   title?: string;
   subtitle?: string;
+  primaryHref?: string;
+  primaryLabel?: string;
 }
 const {
   title = 'Looking for a Reliable Trade Contact?',
   subtitle = 'Send us your inquiry and receive a professional response about product availability, sourcing options, and next steps for your procurement project.',
+  primaryHref = '/request-a-quote/',
+  primaryLabel = 'Request a Quote',
 } = Astro.props;
 ---
 
@@ -14,7 +18,7 @@ const {
     <h2 class="text-2xl sm:text-4xl font-extrabold text-white">{title}</h2>
     <p class="mt-4 max-w-2xl mx-auto text-navy-200 text-base sm:text-lg leading-relaxed">{subtitle}</p>
     <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
-      <a href="/request-a-quote/" class="btn-primary">Request a Quote</a>
+      <a href={primaryHref} class="btn-primary">{primaryLabel}</a>
       <a
         href="https://wa.me/989143403431"
         target="_blank"
