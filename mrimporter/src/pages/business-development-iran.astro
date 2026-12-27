@@ -1,0 +1,85 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTASection from '../components/CTASection.astro';
+
+const sections = [["Market and customer discovery","Clarify the business objective, product or service proposition, target sectors, customer profiles, and assumptions that need validation with local market research."],["Go-to-market planning","Develop an initial route-to-market outline covering potential customer segments, distribution options, commercial channels, positioning questions, and information gaps."],["Business introductions and follow-up","Where suitable, coordinate introductions and business communication with potential customers, distributors, or other commercial contacts. Each contact and activity should be relevant, transparent, and compliant."],["Ongoing development support","Define measurable activities and reporting, such as qualified inquiries, meetings, partner discussions, feedback themes, and agreed next actions. Commercial targets should be realistic and jointly approved."]];
+const faqs = [["Is business development the same as importing?","No. Import coordination focuses on sourcing and bringing goods into a market. Business development may include market research, customer discovery, partner outreach, sales support, and long-term commercial relationship development."],["Can you help establish a branch or office?","We can discuss preliminary local coordination and information gathering. Company formation, licensing, tax, employment, investment, and legal structuring require qualified professional advice and case-specific review."],["How is a project priced?","Fees depend on the agreed scope, research depth, outreach activities, duration, travel or third-party costs, and reporting requirements. A proposal should define deliverables and exclusions before work begins."]];
+---
+
+<PageLayout frontmatter={{
+  title: 'Business Development in Iran | MrImporter',
+  description: 'Local business development support in Iran for international companies, including market exploration, customer identification, partner outreach, and commercial coordination.',
+  path: '/business-development-iran/',
+  jsonLd: [
+    {
+      '@type': 'Service',
+      name: 'Business Development in Iran',
+      provider: { '@type': 'Organization', '@id: 'https://mrimporter.ir/#organization', name: 'MrImporter', url: 'https://mrimporter.ir/' },
+      areaServed: { '@type': 'Country', name: 'Iran' },
+      url: 'https://mrimporter.ir/business-development-iran/',
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(([question, answer]) => ({
+        '@type': 'Question',
+        name: question,
+        acceptedAnswer: { '@type': 'Answer', text: answer },
+      })),
+    },
+  ],
+}}>
+  <PageHero
+    title="Business Development Support in Iran"
+    description="Local business development support in Iran for international companies, including market exploration, customer identification, partner outreach, and commercial coordination."
+    breadcrumb={[{ label: 'Iran Market Entry', href: '/iran-market-entry/' }, { label: 'Business Development Support in Iran' }]}
+  />
+
+  <section class="py-14 sm:py-20">
+    <div class="container-site max-w-4xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-brand-700">Local market support</p>
+      <p class="mt-4 text-lg text-ink-light leading-relaxed">Growing a business in a new country takes local insight, disciplined customer development, and realistic commercial planning. MrImporter works with international companies to explore opportunities in Iran and define practical next steps, from initial market questions to partner communication and ongoing business development support.</p>
+    </div>
+  </section>
+
+  <section class="bg-navy-50 py-14 sm:py-20">
+    <div class="container-site max-w-4xl">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">How we approach the project</h2>
+      <div class="mt-8 space-y-6">
+        {sections.map(([heading, body], index) => (
+          <article class="rounded-2xl border border-navy-100 bg-white p-6 sm:p-8">
+            <p class="text-sm font-bold text-brand-700">STEP {index + 1}</p>
+            <h3 class="mt-2 text-xl font-bold text-ink">{heading}</h3>
+            <p class="mt-3 leading-relaxed text-ink-light">{body}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-20">
+    <div class="container-site max-w-4xl">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Frequently asked questions</h2>
+      <div class="mt-8 space-y-6">
+        {faqs.map(([question, answer]) => (
+          <article>
+            <h3 class="text-lg font-bold text-ink">{question}</h3>
+            <p class="mt-2 leading-relaxed text-ink-light">{answer}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-navy-50 py-12">
+    <div class="container-site max-w-4xl">
+      <p class="text-sm leading-relaxed text-ink-light">All proposed activities are subject to project screening, applicable sanctions and export controls, local regulations, and a written scope of work. Introductions or market support do not guarantee sales, appointments, licensing, or business outcomes. Obtain independent legal, tax, and regulatory advice where required.</p>
+      <p class="mt-4"><a href="/iran-market-entry/" class="font-semibold text-brand-700 hover:underline">Explore all Iran market entry services</a></p>
+    </div>
+  </section>
+
+  <CTASection
+    title="Discuss Your Iran Business Development Project"
+    subtitle="Share your company profile, product or service, target customer group, and the support you need. We can assess whether a suitable and compliant project scope can be discussed."
+  />
+</PageLayout>
