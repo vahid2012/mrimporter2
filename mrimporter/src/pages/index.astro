@@ -11,12 +11,12 @@ const recentPosts = (await getCollection('blog'))
   .slice(0, 3);
 
 const services = [
-  { title: 'Iran Market Research', description: 'Explore target sectors, customer groups, competitors, and market assumptions before committing resources.' },
-  { title: 'Distributor & Partner Identification', description: 'Define partner criteria and support a structured search for relevant local distributors and business contacts.' },
-  { title: 'Commercial Representation', description: 'Discuss a clearly scoped local sales or commercial representation arrangement under a written agreement.' },
-  { title: 'Marketing & Customer Development', description: 'Plan relevant outreach, support business introductions, and develop a practical customer pipeline.' },
-  { title: 'Import & Distribution Coordination', description: 'Coordinate suitable product inquiries, supplier communication, and local distribution discussions.' },
-  { title: 'Local Business Presence', description: 'Explore options for local representation or a business presence with qualified legal and regulatory guidance.' },
+  { title: 'Iran Market Research', description: 'Explore target sectors, customer groups, competitors, and market assumptions before committing resources.', href: '/iran-market-entry/' },
+  { title: 'Distributor & Partner Identification', description: 'Define partner criteria and support a structured search for relevant local distributors and business contacts.', href: '/find-distributor-iran/' },
+  { title: 'Commercial Representation', description: 'Discuss a clearly scoped local sales or commercial representation arrangement under a written agreement.', href: '/commercial-representation-iran/' },
+  { title: 'Marketing & Customer Development', description: 'Plan relevant outreach, support business introductions, and develop a practical customer pipeline.', href: '/business-development-iran/' },
+  { title: 'Import & Distribution Coordination', description: 'Coordinate suitable product inquiries, supplier communication, and local distribution discussions.', href: '/products/' },
+  { title: 'Local Business Presence', description: 'Explore options for local representation or a business presence with qualified legal and regulatory guidance.', href: '/iran-market-entry/' },
 ];
 
 const whyUs = [
@@ -65,8 +65,8 @@ const orgJsonLd = {
 ---
 
 <PageLayout frontmatter={{
-  title: 'Iran Market Entry, Importing & Business Development',
-  description: 'MrImporter helps international companies explore the Iranian market through import coordination, market research, distributor identification, commercial representation, and business development support.',
+  title: 'Iran Market Entry & Business Development Partner',
+  description: 'Enter and grow in Iran with a local business development partner. MrImporter supports international companies with market research, distributor search, commercial representation and customer development.',
   path: '/',
   jsonLd: orgJsonLd,
 }}>
@@ -90,7 +90,7 @@ const orgJsonLd = {
           Your Partner for Entering and Growing in the Iranian Market
         </h1>
         <p class="mt-6 text-base sm:text-lg text-navy-100 leading-relaxed">
-          MrImporter helps international manufacturers, exporters, and companies explore opportunities in Iran through import coordination, market research, local business development, commercial representation, and customer outreach.
+          We help international manufacturers, exporters, and service providers assess the Iranian market, identify suitable distributors and commercial partners, develop customer relationships, and coordinate a responsible market-entry process.
         </p>
         <div class="mt-8 flex flex-col sm:flex-row gap-4">
           <a href="/iran-market-entry/" class="btn-primary">Explore Market Entry Services</a>
@@ -107,7 +107,7 @@ const orgJsonLd = {
         <SectionHeading
           eyebrow="Who We Are"
           title="More Than Importing: Build Your Business in Iran"
-          description="Based in Urmia, Iran, MrImporter supports international companies seeking a local trade contact for market exploration, business development, and import coordination."
+          description="Based in Urmia, Iran, MrImporter works with international companies that need local market insight, partner identification, customer development, and practical trade coordination."
         />
         <p class="mt-4 text-ink-light leading-relaxed">
           We work with companies that want to understand the Iranian market, identify relevant business partners, develop customer relationships, explore distribution or commercial representation, or coordinate suitable import opportunities. Each engagement begins with a defined objective and a realistic, transparent scope.
@@ -131,23 +131,6 @@ const orgJsonLd = {
     </div>
   </section>
 
-  <!-- Product Categories -->
-  <section class="bg-navy-50 py-16 sm:py-24">
-    <div class="container-site">
-      <SectionHeading
-        eyebrow="Product Categories"
-        title="Five Focused Product Sectors"
-        description="We concentrate on five product categories where clear communication and careful supplier coordination add real value for our customers."
-        align="center"
-      />
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {categories.map((category, i) => (
-          <ProductCard category={category} loading={i < 3 ? 'eager' : 'lazy'} />
-        ))}
-      </div>
-    </div>
-  </section>
-
   <!-- Services -->
   <section class="py-16 sm:py-24">
     <div class="container-site">
@@ -159,7 +142,7 @@ const orgJsonLd = {
       />
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {services.map((service) => (
-          <div class="bg-white rounded-2xl border border-navy-100 p-6 hover:border-brand-600/40 hover:shadow-md transition-all duration-300">
+          <a href={service.href} class="group block bg-white rounded-2xl border border-navy-100 p-6 hover:border-brand-600/40 hover:shadow-md transition-all duration-300">
             <div class="w-10 h-10 rounded-lg bg-brand-50 flex items-center justify-center mb-4">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#239B56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
@@ -169,6 +152,23 @@ const orgJsonLd = {
             <h3 class="text-base font-bold text-ink">{service.title}</h3>
             <p class="mt-2 text-sm text-ink-light leading-relaxed">{service.description}</p>
           </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+\n  <!-- Product Categories -->
+  <section class="bg-navy-50 py-16 sm:py-24">
+    <div class="container-site">
+      <SectionHeading
+        eyebrow="Product Categories"
+        title="Five Focused Product Sectors"
+        description="We concentrate on five product categories where clear communication and careful supplier coordination add real value for our customers."
+        align="center"
+      />
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {categories.map((category, i) => (
+          <ProductCard category={category} loading={i < 3 ? 'eager' : 'lazy'} />
         ))}
       </div>
     </div>
@@ -236,5 +236,5 @@ const orgJsonLd = {
     </div>
   </section>
 
-  <CTASection />
+  <CTASection title="Planning to Enter or Grow in Iran?" subtitle="Tell us about your company, target market, and commercial objectives. We will discuss whether MrImporter can support your next steps." />
 </PageLayout>
