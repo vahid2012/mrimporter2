@@ -10,6 +10,8 @@ interface Props {
     path?: string;
     ogImage?: string;
     jsonLd?: object | object[];
+    ogType?: string;
+    publishedTime?: string;
   };
 }
 const { frontmatter } = Astro.props;
@@ -21,6 +23,8 @@ const { frontmatter } = Astro.props;
   path={frontmatter.path}
   ogImage={frontmatter.ogImage}
   jsonLd={frontmatter.jsonLd}
+  ogType={frontmatter.ogType}
+  publishedTime={frontmatter.publishedTime}
 >
   <Header />
   <main class="flex-1">
