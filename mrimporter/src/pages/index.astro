@@ -11,30 +11,12 @@ const recentPosts = (await getCollection('blog'))
   .slice(0, 3);
 
 const services = [
-  {
-    title: 'Import and Export Coordination',
-    description: 'Coordinating cross-border trade documentation, timelines, and communication between buyers and suppliers.',
-  },
-  {
-    title: 'Product Sourcing Assistance',
-    description: 'Helping procurement teams identify suitable products and suppliers across selected industrial and commercial sectors.',
-  },
-  {
-    title: 'Supplier Communication',
-    description: 'Managing clear, professional correspondence between international buyers and manufacturers or trading companies.',
-  },
-  {
-    title: 'Procurement Support',
-    description: 'Supporting quotation requests, specification reviews, and order coordination for business customers.',
-  },
-  {
-    title: 'Commercial Inquiry Management',
-    description: 'Handling trade inquiries professionally and responding with relevant product and supplier information.',
-  },
-  {
-    title: 'International Business Communication',
-    description: 'Bridging language and business-practice gaps so international transactions proceed with clarity.',
-  },
+  { title: 'Iran Market Research', description: 'Explore target sectors, customer groups, competitors, and market assumptions before committing resources.' },
+  { title: 'Distributor & Partner Identification', description: 'Define partner criteria and support a structured search for relevant local distributors and business contacts.' },
+  { title: 'Commercial Representation', description: 'Discuss a clearly scoped local sales or commercial representation arrangement under a written agreement.' },
+  { title: 'Marketing & Customer Development', description: 'Plan relevant outreach, support business introductions, and develop a practical customer pipeline.' },
+  { title: 'Import & Distribution Coordination', description: 'Coordinate suitable product inquiries, supplier communication, and local distribution discussions.' },
+  { title: 'Local Business Presence', description: 'Explore options for local representation or a business presence with qualified legal and regulatory guidance.' },
 ];
 
 const whyUs = [
@@ -111,7 +93,7 @@ const orgJsonLd = {
           MrImporter helps international manufacturers, exporters, and companies explore opportunities in Iran through import coordination, market research, local business development, commercial representation, and customer outreach.
         </p>
         <div class="mt-8 flex flex-col sm:flex-row gap-4">
-          <a href="/products/" class="btn-primary">Explore Our Products</a>
+          <a href="/iran-market-entry/" class="btn-primary">Explore Market Entry Services</a>
           <a href="/request-a-quote/" class="btn-white">Request a Quote</a>
         </div>
       </div>
