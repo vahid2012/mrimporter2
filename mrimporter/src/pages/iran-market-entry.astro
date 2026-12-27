@@ -1,0 +1,150 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import CTASection from '../components/CTASection.astro';
+
+const services = [
+  {
+    title: 'Iran market research',
+    description: 'Define the target sector, assess customer segments, map relevant competitors, and identify the questions that need local validation before market entry.',
+  },
+  {
+    title: 'Business partner and distributor search',
+    description: 'Develop a structured profile for potential distributors, commercial partners, and business customers, then support initial business communication.',
+  },
+  {
+    title: 'Commercial representation',
+    description: 'Discuss a clearly scoped local sales or commercial representation arrangement, subject to due diligence, written agreement, and applicable law.',
+  },
+  {
+    title: 'Marketing and customer development',
+    description: 'Plan locally relevant outreach, support business introductions, and help develop a practical pipeline of prospective customers.',
+  },
+  {
+    title: 'Import and distribution coordination',
+    description: 'Where suitable and lawful, coordinate product inquiries, supplier communication, import requirements, and local distribution discussions.',
+  },
+  {
+    title: 'Local business presence',
+    description: 'Help international companies explore options for a local representative, office, branch, or other presence, with legal and regulatory advice obtained from qualified professionals.',
+  },
+];
+
+const steps = [
+  'Understand your product, target customers, objectives, and preferred level of local involvement.',
+  'Review market assumptions, relevant restrictions, and the information needed for a responsible feasibility assessment.',
+  'Agree on a written scope, deliverables, responsibilities, timeline, and commercial terms.',
+  'Carry out the agreed research, introductions, communication, or coordination and report progress clearly.',
+];
+---
+
+<PageLayout frontmatter={{
+  title: 'Iran Market Entry & Business Development Services',
+  description: 'Explore the Iranian market with local support for market research, distributor identification, commercial representation, customer development, and lawful business presence.',
+  path: '/iran-market-entry/',
+  jsonLd: {
+    '@type': 'Service',
+    name: 'Iran Market Entry and Business Development Support',
+    serviceType: 'Market entry, business development, commercial representation and local trade coordination',
+    provider: {
+      '@type': 'Organization',
+      '@id': 'https://mrimporter.ir/#organization',
+      name: 'MrImporter',
+      url: 'https://mrimporter.ir/',
+    },
+    areaServed: { '@type': 'Country', name: 'Iran' },
+    url: 'https://mrimporter.ir/iran-market-entry/',
+  },
+}}>
+  <PageHero
+    title="Build Your Business in the Iranian Market"
+    description="More than an import contact: MrImporter supports international companies exploring market opportunities, local partners, commercial representation, and long-term business development in Iran."
+    breadcrumb={[{ label: 'Iran Market Entry' }]}
+  />
+
+  <section class="py-14 sm:py-20">
+    <div class="container-site max-w-4xl">
+      <p class="text-sm font-semibold uppercase tracking-wider text-brand-700">Your local business development contact</p>
+      <h2 class="mt-3 text-2xl sm:text-3xl font-extrabold text-ink">Enter the market with a clear plan and a capable local counterpart</h2>
+      <p class="mt-5 text-ink-light leading-relaxed">
+        Entering a new market involves more than finding a buyer. International manufacturers,
+        exporters, and service providers may need reliable market information, introductions to
+        relevant companies, local sales support, or help evaluating how to establish a business
+        presence. MrImporter is based in Urmia, Iran, and can discuss a project-specific scope of
+        local research, business communication, and trade coordination.
+      </p>
+      <p class="mt-4 text-ink-light leading-relaxed">
+        Our role is agreed individually for each project. We aim to make the opportunity, required
+        resources, limitations, and next steps clear before work begins. We do not represent that
+        every product, transaction, investment, or business structure is permitted or commercially
+        viable.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-navy-50 py-14 sm:py-20">
+    <div class="container-site">
+      <div class="max-w-2xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-brand-700">How we can support you</p>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-extrabold text-ink">Market entry and business development services</h2>
+        <p class="mt-4 text-ink-light leading-relaxed">Select the support that fits your commercial objective. The exact deliverables and availability are confirmed during project scoping.</p>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {services.map((service, index) => (
+          <article class="rounded-2xl border border-navy-100 bg-white p-6">
+            <span class="text-sm font-bold text-brand-700">{String(index + 1).padStart(2, '0')}</span>
+            <h3 class="mt-3 text-lg font-bold text-ink">{service.title}</h3>
+            <p class="mt-3 text-sm leading-relaxed text-ink-light">{service.description}</p>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 sm:py-20">
+    <div class="container-site grid gap-12 lg:grid-cols-2">
+      <div>
+        <p class="text-sm font-semibold uppercase tracking-wider text-brand-700">Who we work with</p>
+        <h2 class="mt-3 text-2xl sm:text-3xl font-extrabold text-ink">For companies looking for a route into Iran</h2>
+        <ul class="mt-6 space-y-4 text-ink-light leading-relaxed">
+          <li><strong class="text-ink">Manufacturers and exporters</strong> exploring demand, import channels, and local commercial partners.</li>
+          <li><strong class="text-ink">International brands</strong> considering sales representation, distribution, or customer development.</li>
+          <li><strong class="text-ink">Companies with existing Iranian customers</strong> seeking more structured local communication and market support.</li>
+          <li><strong class="text-ink">Businesses assessing a local presence</strong> that need preliminary coordination before obtaining specialist legal and regulatory advice.</li>
+        </ul>
+      </div>
+      <div class="rounded-2xl bg-navy-900 p-8 text-white">
+        <p class="text-sm font-semibold uppercase tracking-wider text-brand-300">A transparent process</p>
+        <h2 class="mt-3 text-2xl font-extrabold">From first discussion to an agreed scope</h2>
+        <ol class="mt-6 space-y-5">
+          {steps.map((step, index) => (
+            <li class="flex gap-4">
+              <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-brand-600 text-sm font-bold">{index + 1}</span>
+              <span class="text-sm leading-relaxed text-navy-100">{step}</span>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-navy-50 py-14 sm:py-20">
+    <div class="container-site max-w-4xl">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">Compliance and practical limitations</h2>
+      <p class="mt-4 text-ink-light leading-relaxed">
+        Iran-related trade and business activity can be affected by sanctions, export controls,
+        banking restrictions, licensing rules, product-specific requirements, and local regulations.
+        Any proposed activity must be screened for the relevant parties, goods, services, payment
+        routes, and jurisdictions before commitments are made. MrImporter does not provide legal,
+        tax, investment, or sanctions opinions; clients should obtain advice from qualified
+        professionals in the relevant jurisdictions. We will only discuss work that can be
+        responsibly assessed and lawfully undertaken.
+      </p>
+    </div>
+  </section>
+
+  <CTASection
+    title="Exploring a Business Opportunity in Iran?"
+    description="Tell us about your company, product or service, target customers, and the kind of local support you are considering. We can discuss whether there is a suitable project scope."
+  />
+</PageLayout>
