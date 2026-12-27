@@ -36,15 +36,19 @@ const fullJsonLd = [
     alternateName: 'MrImporter.ir',
     url: SITE,
     description:
-      'MrImporter is an Iran-based international trade company supporting import, export, product sourcing, and procurement coordination across industrial and commercial sectors.',
+      'MrImporter helps international companies explore the Iranian market through trade coordination, market research, partner identification, and business development support.',
     inLanguage: 'en',
     publisher: {
       '@type': 'Organization',
+      '@id': 'https://mrimporter.ir/#organization',
       name: 'MrImporter',
       url: SITE,
     },
   },
-  ...jsonLdArray,
+  ...jsonLdArray.map((item) => ({
+    '@context': 'https://schema.org',
+    ...item,
+  })),
 ];
 const jsonLdStr = JSON.stringify(fullJsonLd);
 ---
@@ -60,7 +64,7 @@ const jsonLdStr = JSON.stringify(fullJsonLd);
     <link rel="canonical" href={canonical} />
     <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1'} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
 
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="MrImporter" />
